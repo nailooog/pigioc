@@ -1,0 +1,27 @@
+# Pig IOC source: 国家信息安全漏洞库 (CNNVD) — 漏洞信息
+# Category: government · Format: html-list · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: no
+id: "cnnvd-vuln-info"
+name: "国家信息安全漏洞库 (CNNVD) — 漏洞信息"
+category: "government"
+format: "html-list"
+url: "https://www.cnnvd.org.cn/"
+homepage: "https://www.cnnvd.org.cn/"
+language: "zh-CN"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — CNNVD copyright; factual extraction only"
+  url: "https://www.cnnvd.org.cn/"
+attribution: "国家信息安全漏洞库 CNNVD"
+tags:
+  - "vulnerability"
+  - "cve"
+iocTypes:
+  - "cve"
+maxRecords: 500
+options:
+  itemSelector: ".vul-list li, .list li"
+  fetchArticles: false
+  articleContentSelector: ".content, article"
+notes: "Disabled: cnnvd.org.cn is a client-rendered SPA (the HTML shell contains no notice list); collecting would require reverse-engineering its private API."

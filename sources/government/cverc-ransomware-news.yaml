@@ -1,0 +1,33 @@
+# Pig IOC source: 国家计算机病毒应急处理中心 — 勒索软件动态 (CVERC ransomware news)
+# Category: government · Format: html-list · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: yes
+id: "cverc-ransomware-news"
+name: "国家计算机病毒应急处理中心 — 勒索软件动态 (CVERC ransomware news)"
+category: "government"
+format: "html-list"
+url: "https://www.cverc.org.cn/head/lesuoruanjian/mulu.htm"
+homepage: "https://www.cverc.org.cn/"
+language: "zh-CN"
+redistribute: false
+license:
+  name: "Copyright — CVERC (国家计算机病毒应急处理中心) copyright; factual extraction only"
+  url: "https://www.cverc.org.cn/"
+attribution: "国家计算机病毒应急处理中心 CVERC"
+tags:
+  - "ransomware"
+  - "malware"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "sha256"
+rateLimitMs: 4000
+maxRecords: 500
+options:
+  itemSelector: "div.homelist li"
+  linkSelector: "a[href]"
+  titleSelector: "a"
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "#BodyLabel, .detail, .content, .TRS_Editor, .text, article"
+notes: "CVERC ransomware news list; copyrighted government content, facts only and not republished."

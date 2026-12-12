@@ -1,0 +1,33 @@
+# Pig IOC source: Canadian Centre for Cyber Security — alerts and advisories
+# Category: cert · Format: html-list · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "cccs-alerts"
+name: "Canadian Centre for Cyber Security — alerts and advisories"
+category: "cert"
+format: "html-list"
+url: "https://www.cyber.gc.ca/en/alerts-advisories"
+homepage: "https://www.cyber.gc.ca/en/alerts-advisories"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — Government of Canada / Cyber Centre website terms (no explicit republication grant)"
+  url: "https://www.cyber.gc.ca/en/terms-and-conditions"
+attribution: "Canadian Centre for Cyber Security (Cyber Centre)"
+tags:
+  - "advisory"
+  - "vulnerability"
+  - "exploit"
+iocTypes:
+  - "cve"
+  - "ipv4"
+  - "domain"
+  - "url"
+rateLimitMs: 5000
+timeoutMs: 60000
+maxRecords: 1000
+options:
+  itemSelector: "a[href^=\"/en/alerts-advisories/al\"]"
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "article, .article-body, .article-content, .entry-content, .content, .field--name-body, .field-item, main"
+notes: "Large Angular-rendered listing page; alert links are extracted directly. Copyrighted; facts only, not republished."

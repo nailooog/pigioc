@@ -1,0 +1,25 @@
+# Pig IOC source: GreenSnow — attacking IP blocklist
+# Category: open-ioc · Format: txt · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "greensnow-blocklist"
+name: "GreenSnow — attacking IP blocklist"
+category: "open-ioc"
+format: "txt"
+url: "https://blocklist.greensnow.co/greensnow.txt"
+homepage: "https://greensnow.co/"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — GreenSnow blocklist terms (no explicit republication licence)"
+  url: "https://greensnow.co/"
+attribution: "GreenSnow community blocklist"
+tags:
+  - "bruteforce"
+  - "scanner"
+  - "spam"
+iocTypes:
+  - "ipv4"
+rateLimitMs: 3000
+maxRecords: 5000
+options: {}
+notes: "IPs harvested from honeypots for scans and brute force; no explicit republication licence, used for enrichment only."

@@ -1,0 +1,23 @@
+# Pig IOC source: OpenPhish — public phishing URL feed
+# Category: open-ioc · Format: txt · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "openphish-public-feed"
+name: "OpenPhish — public phishing URL feed"
+category: "open-ioc"
+format: "txt"
+url: "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt"
+homepage: "https://openphish.com/"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — OpenPhish public feed terms (free public feed; commercial use requires a licence)"
+  url: "https://openphish.com/faq.html"
+attribution: "OpenPhish public phishing feed (https://openphish.com/)"
+tags:
+  - "phishing"
+iocTypes:
+  - "url"
+rateLimitMs: 5000
+maxRecords: 5000
+options: {}
+notes: "Official openphish.com/feed.txt redirects to the GitHub-hosted public feed mirror; used for local enrichment only, not republished."

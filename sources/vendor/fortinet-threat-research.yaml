@@ -1,0 +1,31 @@
+# Pig IOC source: Fortinet — threat research blog
+# Category: vendor · Format: rss · Language: en
+# Redistribution: not allowed · Enabled by default: no
+id: "fortinet-threat-research"
+name: "Fortinet — threat research blog"
+category: "vendor"
+format: "rss"
+url: "https://www.fortinet.com/blog/threat-research/rss.xml"
+homepage: "https://www.fortinet.com/blog/threat-research"
+language: "en"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — Fortinet copyright; no republication grant"
+  url: "https://www.fortinet.com/legal"
+attribution: "Fortinet FortiGuard Labs"
+tags:
+  - "malware"
+  - "apt"
+  - "c2"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "sha256"
+maxRecords: 1000
+options:
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "article, .content, main"
+notes: "Disabled: the documented blog RSS path returns HTTP 404 and no replacement feed was found on the site; enable after locating the current feed URL."

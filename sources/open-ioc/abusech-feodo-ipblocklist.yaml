@@ -1,0 +1,25 @@
+# Pig IOC source: abuse.ch Feodo Tracker — botnet C2 IP blocklist
+# Category: open-ioc · Format: txt · Language: en
+# Redistribution: allowed · Enabled by default: yes
+id: "abusech-feodo-ipblocklist"
+name: "abuse.ch Feodo Tracker — botnet C2 IP blocklist"
+category: "open-ioc"
+format: "txt"
+url: "https://feodotracker.abuse.ch/downloads/ipblocklist.txt"
+homepage: "https://feodotracker.abuse.ch/"
+language: "en"
+redistribute: true
+license:
+  name: "CC0-1.0"
+  url: "https://creativecommons.org/publicdomain/zero/1.0/"
+attribution: "abuse.ch community datasets (CC0 1.0)"
+tags:
+  - "c2"
+  - "botnet"
+  - "malware"
+iocTypes:
+  - "ipv4"
+rateLimitMs: 2000
+maxRecords: 20000
+options: {}
+notes: "Plain-text blocklist of Feodo Tracker botnet C2 IPs; botnet C2 infrastructure only, no URL/domain records."

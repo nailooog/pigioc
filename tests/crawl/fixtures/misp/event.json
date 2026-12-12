@@ -1,0 +1,64 @@
+{
+ "response": [
+  {
+   "Event": {
+    "id": "1",
+    "uuid": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+    "info": "Phishing campaign against bank customers",
+    "date": "2026-01-01",
+    "threat_level_id": "1",
+    "published": true,
+    "Attribute": [
+     {
+      "type": "domain",
+      "value": "misp-domain.test-domain.top",
+      "category": "Network activity",
+      "comment": "phishing domain",
+      "timestamp": "1767225600",
+      "to_ids": true,
+      "Tag": [
+       {
+        "name": "phishing"
+       },
+       {
+        "name": "tlp:white"
+       }
+      ]
+     },
+     {
+      "type": "ip-dst",
+      "value": "45.155.205.233",
+      "category": "Network activity",
+      "comment": "C2",
+      "to_ids": true
+     },
+     {
+      "type": "url",
+      "value": "http://misp-domain.test-domain.top/login",
+      "comment": "login page"
+     },
+     {
+      "type": "sha256",
+      "value": "fa374b64a6b99e2c4addf32811e54d4e3eacf5e51c9d7661dbc2e0537185fbf6",
+      "comment": "payload"
+     },
+     {
+      "type": "domain|ip",
+      "value": "combo.test-domain.top|91.240.118.172",
+      "comment": "combo"
+     },
+     {
+      "type": "ip-src|port",
+      "value": "8.8.4.4:443",
+      "comment": "ip with port"
+     },
+     {
+      "type": "email",
+      "value": "not@an-ioc.test-domain.top",
+      "comment": "email skipped"
+     }
+    ]
+   }
+  }
+ ]
+}

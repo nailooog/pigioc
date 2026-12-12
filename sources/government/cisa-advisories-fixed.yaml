@@ -1,0 +1,33 @@
+# Pig IOC source: CISA #StopRansomware advisories (fixed article URLs)
+# Category: government · Format: html-article · Language: en
+# Redistribution: allowed · Enabled by default: yes
+id: "cisa-advisories-fixed"
+name: "CISA #StopRansomware advisories (fixed article URLs)"
+category: "government"
+format: "html-article"
+url: "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-131a"
+homepage: "https://www.cisa.gov/stopransomware"
+language: "en"
+redistribute: true
+license:
+  name: "Public domain (U.S. Government work, 17 USC 105)"
+  url: "https://www.cisa.gov/privacy-and-use-policy"
+attribution: "CISA #StopRansomware advisories — U.S. Government work, public domain"
+tags:
+  - "ransomware"
+  - "advisory"
+  - "malware"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "sha256"
+  - "cve"
+rateLimitMs: 3000
+maxRecords: 1000
+options:
+  urls:
+    - "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-131a"
+    - "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a"
+  articleContentSelector: "article, .c-content, main"
+notes: "IOC-rich fixed advisory pages (Black Basta / Play ransomware); demonstrates the html-article format and keeps a slow-changing, high-quality baseline of IOCs."

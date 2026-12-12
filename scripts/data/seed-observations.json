@@ -1,0 +1,4450 @@
+[
+  {
+    "sourceId": "abusech-feodo-ipblocklist-json",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://feodotracker.abuse.ch/downloads/ipblocklist.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "162.243.103.246",
+    "type": "ipv4",
+    "firstSeen": "2022-06-04T21:24:53.000Z",
+    "lastSeen": "2026-03-07T00:00:00.000Z",
+    "tags": [
+      "c2",
+      "botnet",
+      "feodo"
+    ],
+    "categories": [
+      "c2",
+      "botnet"
+    ],
+    "family": "Emotet",
+    "context": "Feodo Tracker botnet C2 Emotet (offline, US)",
+    "confidenceHint": 85
+  },
+  {
+    "sourceId": "abusech-feodo-ipblocklist-json",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://feodotracker.abuse.ch/downloads/ipblocklist.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "50.16.16.211",
+    "type": "ipv4",
+    "firstSeen": "2025-12-30T13:56:31.000Z",
+    "lastSeen": "2026-03-12T00:00:00.000Z",
+    "tags": [
+      "c2",
+      "botnet",
+      "feodo"
+    ],
+    "categories": [
+      "c2",
+      "botnet"
+    ],
+    "family": "QakBot",
+    "context": "Feodo Tracker botnet C2 QakBot (online, US)",
+    "confidenceHint": 85
+  },
+  {
+    "sourceId": "abusech-feodo-ipblocklist-json",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://feodotracker.abuse.ch/downloads/ipblocklist.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "34.204.119.63",
+    "type": "ipv4",
+    "firstSeen": "2026-01-13T21:41:15.000Z",
+    "lastSeen": "2026-03-01T00:00:00.000Z",
+    "tags": [
+      "c2",
+      "botnet",
+      "feodo"
+    ],
+    "categories": [
+      "c2",
+      "botnet"
+    ],
+    "family": "QakBot",
+    "context": "Feodo Tracker botnet C2 QakBot (offline, US)",
+    "confidenceHint": 85
+  },
+  {
+    "sourceId": "abusech-feodo-ipblocklist-json",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://feodotracker.abuse.ch/downloads/ipblocklist.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "178.62.3.223",
+    "type": "ipv4",
+    "firstSeen": "2026-02-17T05:41:23.000Z",
+    "lastSeen": "2026-02-18T00:00:00.000Z",
+    "tags": [
+      "c2",
+      "botnet",
+      "feodo"
+    ],
+    "categories": [
+      "c2",
+      "botnet"
+    ],
+    "family": "QakBot",
+    "context": "Feodo Tracker botnet C2 QakBot (offline, GB)",
+    "confidenceHint": 85
+  },
+  {
+    "sourceId": "abusech-feodo-ipblocklist-json",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://feodotracker.abuse.ch/downloads/ipblocklist.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "27.133.154.218",
+    "type": "ipv4",
+    "firstSeen": "2026-03-04T14:28:39.000Z",
+    "lastSeen": "2026-03-05T00:00:00.000Z",
+    "tags": [
+      "c2",
+      "botnet",
+      "feodo"
+    ],
+    "categories": [
+      "c2",
+      "botnet"
+    ],
+    "family": "QakBot",
+    "context": "Feodo Tracker botnet C2 QakBot (offline, JP)",
+    "confidenceHint": 85
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "50651a66977ae38a8f2c99440d2d80d11f691eb4",
+    "type": "sha1",
+    "firstSeen": "2026-12-02T10:33:06.000Z",
+    "lastSeen": "2026-12-02T10:33:06.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "PureRAT",
+    "context": "SSLBL malicious TLS certificate: PureRAT C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "91ad53a1fa3f5f3674d227a2382ed24520a45d77",
+    "type": "sha1",
+    "firstSeen": "2026-12-02T10:11:08.000Z",
+    "lastSeen": "2026-12-02T10:11:08.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "OffLoader",
+    "context": "SSLBL malicious TLS certificate: OffLoader C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "b69639ec4943d897868ffb54de86160c1fa377b7",
+    "type": "sha1",
+    "firstSeen": "2026-12-02T10:09:18.000Z",
+    "lastSeen": "2026-12-02T10:09:18.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "OffLoader",
+    "context": "SSLBL malicious TLS certificate: OffLoader C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "dc03397fd94a8b619a3297c24d09e36a61c9a266",
+    "type": "sha1",
+    "firstSeen": "2026-12-02T10:09:01.000Z",
+    "lastSeen": "2026-12-02T10:09:01.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "OffLoader",
+    "context": "SSLBL malicious TLS certificate: OffLoader C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "6a4421d713c58ee439166ae243844b7ab5c62009",
+    "type": "sha1",
+    "firstSeen": "2026-12-02T09:53:36.000Z",
+    "lastSeen": "2026-12-02T09:53:36.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "Vidar",
+    "context": "SSLBL malicious TLS certificate: Vidar C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "0ca3ce2e131ac00c51fa2c6baa1ec7d39f261fca",
+    "type": "sha1",
+    "firstSeen": "2026-12-02T09:51:55.000Z",
+    "lastSeen": "2026-12-02T09:51:55.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "ACRStealer",
+    "context": "SSLBL malicious TLS certificate: ACRStealer C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "369bad3530d39a8d4d29c247b283c715c74f9880",
+    "type": "sha1",
+    "firstSeen": "2026-12-01T18:10:48.000Z",
+    "lastSeen": "2026-12-01T18:10:48.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "Malware",
+    "context": "SSLBL malicious TLS certificate: Malware C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "7d920fe9a838b8a685fce3387e07c06e9b7a984f",
+    "type": "sha1",
+    "firstSeen": "2026-12-01T17:35:16.000Z",
+    "lastSeen": "2026-12-01T17:35:16.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "OffLoader",
+    "context": "SSLBL malicious TLS certificate: OffLoader C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "2776fd3d3761874ff8c940ba30cd7b8edf5c21ec",
+    "type": "sha1",
+    "firstSeen": "2026-12-01T17:34:40.000Z",
+    "lastSeen": "2026-12-01T17:34:40.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "Vidar",
+    "context": "SSLBL malicious TLS certificate: Vidar C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "afb39225c7c0666a2b1664b5932fc51928be94a1",
+    "type": "sha1",
+    "firstSeen": "2026-12-01T17:34:08.000Z",
+    "lastSeen": "2026-12-01T17:34:08.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "PureRAT",
+    "context": "SSLBL malicious TLS certificate: PureRAT C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "c3bd92fdc79a5737a9731ab6a22cfaa8cfa73f44",
+    "type": "sha1",
+    "firstSeen": "2026-12-01T17:32:10.000Z",
+    "lastSeen": "2026-12-01T17:32:10.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "PureLogsStealer",
+    "context": "SSLBL malicious TLS certificate: PureLogsStealer C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "bfbcd2802186b6c5707f7ff6341b87c12b97f4a4",
+    "type": "sha1",
+    "firstSeen": "2026-08-30T08:30:35.000Z",
+    "lastSeen": "2026-08-30T08:30:35.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "PureRAT",
+    "context": "SSLBL malicious TLS certificate: PureRAT C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "f1740762a8ed805fa56846150e4b7fbafc84ba1c",
+    "type": "sha1",
+    "firstSeen": "2026-05-26T05:13:36.000Z",
+    "lastSeen": "2026-05-26T05:13:36.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "ACRStealer",
+    "context": "SSLBL malicious TLS certificate: ACRStealer C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "952943ce38e1497736f79a88ec948506a915990d",
+    "type": "sha1",
+    "firstSeen": "2026-02-12T09:16:42.000Z",
+    "lastSeen": "2026-02-12T09:16:42.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "OffLoader",
+    "context": "SSLBL malicious TLS certificate: OffLoader C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "cb4b807c5accce51bcd57bb5c9a97e71c4869e5a",
+    "type": "sha1",
+    "firstSeen": "2025-09-23T11:19:13.000Z",
+    "lastSeen": "2025-09-23T11:19:13.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "Rhadamanthys",
+    "context": "SSLBL malicious TLS certificate: Rhadamanthys C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "30683709c6900a6c8819ed76f705217a3c802701",
+    "type": "sha1",
+    "firstSeen": "2025-06-12T08:49:10.000Z",
+    "lastSeen": "2025-06-12T08:49:10.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "Malware",
+    "context": "SSLBL malicious TLS certificate: Malware C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "1475e04948f08808733fe65090d7711ebe013351",
+    "type": "sha1",
+    "firstSeen": "2025-03-07T15:35:41.000Z",
+    "lastSeen": "2025-03-07T15:35:41.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "LummaStealer",
+    "context": "SSLBL malicious TLS certificate: LummaStealer C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "2de65adb4038cc50d726bc98e5cb348ebddbb04d",
+    "type": "sha1",
+    "firstSeen": "2024-05-03T09:34:23.000Z",
+    "lastSeen": "2024-05-03T09:34:23.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "Metasploit",
+    "context": "SSLBL malicious TLS certificate: Metasploit C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "3250302bad47da42cd0b8cc8c114b58aafc4aedb",
+    "type": "sha1",
+    "firstSeen": "2022-07-15T11:57:30.000Z",
+    "lastSeen": "2022-07-15T11:57:30.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "BitRAT",
+    "context": "SSLBL malicious TLS certificate: BitRAT C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "18f0aed8c8318427e3b7aa6994ddea59e637456e",
+    "type": "sha1",
+    "firstSeen": "2021-06-26T06:56:08.000Z",
+    "lastSeen": "2021-06-26T06:56:08.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "BitRAT",
+    "context": "SSLBL malicious TLS certificate: BitRAT C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "0a1e1713c99e6ecffd9193b0054ea10ca56520df",
+    "type": "sha1",
+    "firstSeen": "2020-05-30T11:46:37.000Z",
+    "lastSeen": "2020-05-30T11:46:37.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "QNodeService",
+    "context": "SSLBL malicious TLS certificate: QNodeService C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "3a1f60e1650fc92979c622648fbee15ece6c7a69",
+    "type": "sha1",
+    "firstSeen": "2018-09-14T04:45:48.000Z",
+    "lastSeen": "2018-09-14T04:45:48.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "Gootkit",
+    "context": "SSLBL malicious TLS certificate: Gootkit C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "773bb121214696294101a73318fe30bfc32c2dcf",
+    "type": "sha1",
+    "firstSeen": "2016-10-24T12:18:31.000Z",
+    "lastSeen": "2016-10-24T12:18:31.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "Quakbot",
+    "context": "SSLBL malicious TLS certificate: Quakbot C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "278a38972a62a8c26cf017ab61ae747417a5e687",
+    "type": "sha1",
+    "firstSeen": "2015-11-20T15:04:12.000Z",
+    "lastSeen": "2015-11-20T15:04:12.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "Malware",
+    "context": "SSLBL malicious TLS certificate: Malware C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "6798308190fb070536af19023ae89ba4bd54e9b6",
+    "type": "sha1",
+    "firstSeen": "2014-05-04T08:24:28.000Z",
+    "lastSeen": "2014-05-04T08:24:28.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "Shylock",
+    "context": "SSLBL malicious TLS certificate: Shylock C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "2193fd033d695c69b0e42d190843cde97dd80507",
+    "type": "sha1",
+    "firstSeen": "2014-05-04T08:24:27.000Z",
+    "lastSeen": "2014-05-04T08:24:27.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "Shylock",
+    "context": "SSLBL malicious TLS certificate: Shylock C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "65a77d36d1b53665f60d19718924504f7d3f9508",
+    "type": "sha1",
+    "firstSeen": "2014-05-04T08:10:50.000Z",
+    "lastSeen": "2014-05-04T08:10:50.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "KINS",
+    "context": "SSLBL malicious TLS certificate: KINS C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "86d6aade4ba1414a91b1e7fb3cdd7d503692f410",
+    "type": "sha1",
+    "firstSeen": "2014-05-04T08:10:31.000Z",
+    "lastSeen": "2014-05-04T08:10:31.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "Shylock",
+    "context": "SSLBL malicious TLS certificate: Shylock C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "5afc236d1dd00c9c45457b75226b501b815a59c7",
+    "type": "sha1",
+    "firstSeen": "2014-05-04T08:10:26.000Z",
+    "lastSeen": "2014-05-04T08:10:26.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "Shylock",
+    "context": "SSLBL malicious TLS certificate: Shylock C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "abusech-sslbl-cert",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://sslbl.abuse.ch/blacklist/sslblacklist.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "b08a4939fb88f375a2757eaddc47b1fb8b554439",
+    "type": "sha1",
+    "firstSeen": "2014-05-04T08:09:56.000Z",
+    "lastSeen": "2014-05-04T08:09:56.000Z",
+    "tags": [
+      "c2",
+      "malware",
+      "sslbl"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "family": "Shylock",
+    "context": "SSLBL malicious TLS certificate: Shylock C&C",
+    "confidenceHint": 82
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-140097",
+    "type": "cve",
+    "firstSeen": "2026-12-11T00:00:00.000Z",
+    "lastSeen": "2026-12-11T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "context": "Vite Improper Encoding or Escaping of Output Vulnerability \u2014 Vite Vite",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-136858",
+    "type": "cve",
+    "firstSeen": "2026-12-10T00:00:00.000Z",
+    "lastSeen": "2026-12-10T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "context": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability \u2014 JetBrains TeamCity",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-147577",
+    "type": "cve",
+    "firstSeen": "2026-12-10T00:00:00.000Z",
+    "lastSeen": "2026-12-10T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "context": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability \u2014 Fortinet FortiAnalyzer and FortiManager",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-0342",
+    "type": "cve",
+    "firstSeen": "2026-12-10T00:00:00.000Z",
+    "lastSeen": "2026-12-10T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-0342"
+    ],
+    "context": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability \u2014 Palo Alto Networks PAN-OS",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-105519",
+    "type": "cve",
+    "firstSeen": "2026-12-10T00:00:00.000Z",
+    "lastSeen": "2026-12-10T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "context": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability \u2014 Microsoft Windows",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-23871",
+    "type": "cve",
+    "firstSeen": "2026-12-09T00:00:00.000Z",
+    "lastSeen": "2026-12-09T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-23871"
+    ],
+    "context": "Meta Platforms WhatsApp Improper Input Validation Vulnerability \u2014 Meta Platforms WhatsApp",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-52910",
+    "type": "cve",
+    "firstSeen": "2026-12-09T00:00:00.000Z",
+    "lastSeen": "2026-12-09T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-52910"
+    ],
+    "context": "Linux Kernel BPF Reuseport Race Condition Vulnerability \u2014 Linux Kernel",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-142748",
+    "type": "cve",
+    "firstSeen": "2026-12-09T00:00:00.000Z",
+    "lastSeen": "2026-12-09T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited",
+      "ransomware"
+    ],
+    "categories": [
+      "exploit",
+      "ransomware"
+    ],
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "context": "Microsoft .NET Framework Code Injection Vulnerability \u2014 Microsoft .NET Framework",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-145717",
+    "type": "cve",
+    "firstSeen": "2026-12-09T00:00:00.000Z",
+    "lastSeen": "2026-12-09T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-145717"
+    ],
+    "context": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability \u2014 F5 BIG-IP APM",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-144435",
+    "type": "cve",
+    "firstSeen": "2026-12-09T00:00:00.000Z",
+    "lastSeen": "2026-12-09T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-144435"
+    ],
+    "context": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability \u2014 F5 AI Guardrails and Red Team",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-131530",
+    "type": "cve",
+    "firstSeen": "2026-12-09T00:00:00.000Z",
+    "lastSeen": "2026-12-09T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-131530"
+    ],
+    "context": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability \u2014 Cisco Secure Email Gateway",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-145693",
+    "type": "cve",
+    "firstSeen": "2026-12-07T00:00:00.000Z",
+    "lastSeen": "2026-12-07T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "context": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability \u2014 Microsoft Exchange Server",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-139934",
+    "type": "cve",
+    "firstSeen": "2026-12-04T00:00:00.000Z",
+    "lastSeen": "2026-12-04T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-139934"
+    ],
+    "context": "Microsoft Azure API Management Incorrect Authorization Vulnerability \u2014 Microsoft Azure API Management (APIM)",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-80325",
+    "type": "cve",
+    "firstSeen": "2026-12-04T00:00:00.000Z",
+    "lastSeen": "2026-12-04T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-80325"
+    ],
+    "context": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability \u2014 Ping Identity PingIDM",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-80326",
+    "type": "cve",
+    "firstSeen": "2026-12-04T00:00:00.000Z",
+    "lastSeen": "2026-12-04T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-80326"
+    ],
+    "context": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability \u2014 Ping Identity PingIDM",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-87887",
+    "type": "cve",
+    "firstSeen": "2026-12-03T00:00:00.000Z",
+    "lastSeen": "2026-12-03T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "context": "Acronis Acronis Backup Incorrect Authorization Vulnerability \u2014 Acronis Acronis Backup",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-125160",
+    "type": "cve",
+    "firstSeen": "2026-11-30T00:00:00.000Z",
+    "lastSeen": "2026-11-30T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-125160"
+    ],
+    "context": "TYPO3 CMS Information Disclosure Vulnerability \u2014 TYPO3 TYPO3 CMS",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-61500",
+    "type": "cve",
+    "firstSeen": "2026-11-30T00:00:00.000Z",
+    "lastSeen": "2026-11-30T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-61500"
+    ],
+    "context": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability \u2014 Rejetto HTTP File Server (HFS)",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-120705",
+    "type": "cve",
+    "firstSeen": "2026-11-27T00:00:00.000Z",
+    "lastSeen": "2026-11-27T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-120705"
+    ],
+    "context": "OSGeo GeoServer XML Injection Vulnerability \u2014 OSGeo GeoServer",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-129243",
+    "type": "cve",
+    "firstSeen": "2026-11-27T00:00:00.000Z",
+    "lastSeen": "2026-11-27T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-129243"
+    ],
+    "context": "OSGeo GeoServer Incorrect Authorization Vulnerability \u2014 OSGeo GeoServer",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-136716",
+    "type": "cve",
+    "firstSeen": "2026-11-27T00:00:00.000Z",
+    "lastSeen": "2026-11-27T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-136716"
+    ],
+    "context": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability \u2014 Drupal Core",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-103406",
+    "type": "cve",
+    "firstSeen": "2026-11-25T00:00:00.000Z",
+    "lastSeen": "2026-11-25T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2026-103406"
+    ],
+    "context": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability \u2014 Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2021-26829",
+    "type": "cve",
+    "firstSeen": "2025-11-28T00:00:00.000Z",
+    "lastSeen": "2025-11-28T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2021-26829"
+    ],
+    "context": "OpenPLC ScadaBR Cross-site Scripting Vulnerability \u2014 OpenPLC ScadaBR",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2025-32756",
+    "type": "cve",
+    "firstSeen": "2025-05-14T00:00:00.000Z",
+    "lastSeen": "2025-05-14T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2025-32756"
+    ],
+    "context": "Fortinet Multiple Products Stack-Based Buffer Overflow Vulnerability \u2014 Fortinet Multiple Products",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2024-44308",
+    "type": "cve",
+    "firstSeen": "2024-11-21T00:00:00.000Z",
+    "lastSeen": "2024-11-21T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2024-44308"
+    ],
+    "context": "Apple Multiple Products Code Execution Vulnerability \u2014 Apple Multiple Products",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2024-3400",
+    "type": "cve",
+    "firstSeen": "2024-04-12T00:00:00.000Z",
+    "lastSeen": "2024-04-12T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited",
+      "ransomware"
+    ],
+    "categories": [
+      "exploit",
+      "ransomware"
+    ],
+    "cves": [
+      "CVE-2024-3400"
+    ],
+    "context": "Palo Alto Networks PAN-OS Command Injection Vulnerability \u2014 Palo Alto Networks PAN-OS",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2023-35078",
+    "type": "cve",
+    "firstSeen": "2023-07-25T00:00:00.000Z",
+    "lastSeen": "2023-07-25T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited",
+      "ransomware"
+    ],
+    "categories": [
+      "exploit",
+      "ransomware"
+    ],
+    "cves": [
+      "CVE-2023-35078"
+    ],
+    "context": "Ivanti Endpoint Manager Mobile Authentication Bypass Vulnerability \u2014 Ivanti Endpoint Manager Mobile (EPMM)",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2022-41091",
+    "type": "cve",
+    "firstSeen": "2022-11-08T00:00:00.000Z",
+    "lastSeen": "2022-11-08T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited",
+      "ransomware"
+    ],
+    "categories": [
+      "exploit",
+      "ransomware"
+    ],
+    "cves": [
+      "CVE-2022-41091"
+    ],
+    "context": "Microsoft Windows Mark of the Web (MOTW) Security Feature Bypass Vulnerability \u2014 Microsoft Windows",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2016-0034",
+    "type": "cve",
+    "firstSeen": "2022-05-25T00:00:00.000Z",
+    "lastSeen": "2022-05-25T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited",
+      "ransomware"
+    ],
+    "categories": [
+      "exploit",
+      "ransomware"
+    ],
+    "cves": [
+      "CVE-2016-0034"
+    ],
+    "context": "Microsoft Silverlight Runtime Remote Code Execution Vulnerability \u2014 Microsoft Silverlight",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2021-45382",
+    "type": "cve",
+    "firstSeen": "2022-04-04T00:00:00.000Z",
+    "lastSeen": "2022-04-04T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2021-45382"
+    ],
+    "context": "D-Link Multiple Routers Remote Code Execution Vulnerability \u2014 D-Link Multiple Routers",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2022-26485",
+    "type": "cve",
+    "firstSeen": "2022-03-07T00:00:00.000Z",
+    "lastSeen": "2022-03-07T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2022-26485"
+    ],
+    "context": "Mozilla Firefox Use-After-Free Vulnerability \u2014 Mozilla Firefox",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2020-0796",
+    "type": "cve",
+    "firstSeen": "2022-02-10T00:00:00.000Z",
+    "lastSeen": "2022-02-10T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited",
+      "ransomware"
+    ],
+    "categories": [
+      "exploit",
+      "ransomware"
+    ],
+    "cves": [
+      "CVE-2020-0796"
+    ],
+    "context": "Microsoft SMBv3 Remote Code Execution Vulnerability \u2014 Microsoft SMBv3",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2021-30869",
+    "type": "cve",
+    "firstSeen": "2021-11-03T00:00:00.000Z",
+    "lastSeen": "2021-11-03T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2021-30869"
+    ],
+    "context": "Apple iOS, iPadOS, and macOS Type Confusion Vulnerability \u2014 Apple iOS, iPadOS, and macOS",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2018-8653",
+    "type": "cve",
+    "firstSeen": "2021-11-03T00:00:00.000Z",
+    "lastSeen": "2021-11-03T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2018-8653"
+    ],
+    "context": "Microsoft Internet Explorer Scripting Engine Memory Corruption Vulnerability \u2014 Microsoft Internet Explorer",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2024-10441",
+    "type": "cve",
+    "firstSeen": "2026-11-18T00:00:00.000Z",
+    "lastSeen": "2026-11-18T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited",
+      "ransomware"
+    ],
+    "categories": [
+      "exploit",
+      "ransomware"
+    ],
+    "cves": [
+      "CVE-2024-10441"
+    ],
+    "context": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability \u2014 Synology DiskStation Manager (DSM)",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-59310",
+    "type": "cve",
+    "firstSeen": "2026-08-18T00:00:00.000Z",
+    "lastSeen": "2026-08-18T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited",
+      "ransomware"
+    ],
+    "categories": [
+      "exploit",
+      "ransomware"
+    ],
+    "cves": [
+      "CVE-2026-59310"
+    ],
+    "context": "Broadcom VMware vCenter Path Traversal Vulnerability \u2014 Broadcom VMware vCenter",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-72898",
+    "type": "cve",
+    "firstSeen": "2026-08-11T00:00:00.000Z",
+    "lastSeen": "2026-08-11T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited",
+      "ransomware"
+    ],
+    "categories": [
+      "exploit",
+      "ransomware"
+    ],
+    "cves": [
+      "CVE-2026-72898"
+    ],
+    "context": "Metabase SQL Injection Vulnerability \u2014 Metabase Metabase",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-63077",
+    "type": "cve",
+    "firstSeen": "2026-08-05T00:00:00.000Z",
+    "lastSeen": "2026-08-05T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited",
+      "ransomware"
+    ],
+    "categories": [
+      "exploit",
+      "ransomware"
+    ],
+    "cves": [
+      "CVE-2026-63077"
+    ],
+    "context": "JetBrains TeamCity Deserialization of Untrusted Data Vulnerability \u2014 JetBrains TeamCity",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "cisa-kev",
+    "sourceCategory": "government",
+    "feedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "CVE-2026-20316",
+    "type": "cve",
+    "firstSeen": "2026-07-29T00:00:00.000Z",
+    "lastSeen": "2026-07-29T00:00:00.000Z",
+    "tags": [
+      "cisa-kev",
+      "known-exploited",
+      "ransomware"
+    ],
+    "categories": [
+      "exploit",
+      "ransomware"
+    ],
+    "cves": [
+      "CVE-2026-20316"
+    ],
+    "context": "Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability \u2014 Cisco Secure Firewall Management Center (FMC)",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "antiaginbsgbank.com",
+    "type": "domain",
+    "firstSeen": "2026-12-12T01:07:36.000Z",
+    "lastSeen": "2026-12-12T01:07:36.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @masaomi346 \u2014 malware, phishing (https://x.com/masaomi346/status/2131556541216239689\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://antiaginbsgbank.com",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:07:36.000Z",
+    "lastSeen": "2026-12-12T01:07:36.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @masaomi346 \u2014 malware, phishing (https://x.com/masaomi346/status/2131556541216239689\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "fa374b64a6b99e2c4addf32811e54d4e3eacf5e51c9d7661dbc2e0537185fbf6",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T01:07:36.000Z",
+    "lastSeen": "2026-12-12T01:07:36.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @masaomi346 \u2014 malware, phishing (https://x.com/masaomi346/status/2131556541216239689\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "sagawa-exp10g.club",
+    "type": "domain",
+    "firstSeen": "2026-12-12T01:14:49.000Z",
+    "lastSeen": "2026-12-12T01:14:49.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @kubotaa3 \u2014 phishing (https://x.com/kubotaa3/status/2131558358885024138\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://sagawa-exp10g.club",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:14:49.000Z",
+    "lastSeen": "2026-12-12T01:14:49.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @kubotaa3 \u2014 phishing (https://x.com/kubotaa3/status/2131558358885024138\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "sagawa-expigl.club",
+    "type": "domain",
+    "firstSeen": "2026-12-12T01:14:49.000Z",
+    "lastSeen": "2026-12-12T01:14:49.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @kubotaa3 \u2014 phishing (https://x.com/kubotaa3/status/2131558358885024138\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://sagawa-expigl.club",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:14:49.000Z",
+    "lastSeen": "2026-12-12T01:14:49.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @kubotaa3 \u2014 phishing (https://x.com/kubotaa3/status/2131558358885024138\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "sagawa-expduc.club",
+    "type": "domain",
+    "firstSeen": "2026-12-12T01:14:49.000Z",
+    "lastSeen": "2026-12-12T01:14:49.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @kubotaa3 \u2014 phishing (https://x.com/kubotaa3/status/2131558358885024138\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://sagawa-expduc.club",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:14:49.000Z",
+    "lastSeen": "2026-12-12T01:14:49.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @kubotaa3 \u2014 phishing (https://x.com/kubotaa3/status/2131558358885024138\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "8.216.43.137",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T01:14:49.000Z",
+    "lastSeen": "2026-12-12T01:14:49.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @kubotaa3 \u2014 phishing (https://x.com/kubotaa3/status/2131558358885024138\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "setrak.com.tr",
+    "type": "domain",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://setrak.com.tr",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://setrak.com.tr/adobe/",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://setrak.com.tr/adobe/store.html",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://setrak.com.tr/adobe.zip",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://setrak.com.tr/secureadobe/",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://setrak.com.tr/secureadobe/acrobatupdate/",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://setrak.com.tr/secureadobe/acrobatupdate/?dl=1",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://setrak.com.tr/secureadobe/acrobatupdate/telegram.php",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://setrak.com.tr/secure/",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://setrak.com.tr/secure1/",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://setrak.com.tr/zoom/",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "rheinmetall-automotive.screenconnect.com",
+    "type": "domain",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://rheinmetall-automotive.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "instance-nmj601-relay.screenconnect.com",
+    "type": "domain",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "http://instance-nmj601-relay.screenconnect.com:443",
+    "type": "url",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "16e2e13da76a39c25090bf7217efc09a0211193eac72a34ae85e81baaee57b23",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "c08fd45b34f9b0b9fb30c03186e13bd8188733081a61fb42b1753b35d67bb595",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "3cb988eda2bed736b922af6868c263d4f802791c9db163fc1e2284f751028e53",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T01:53:55.000Z",
+    "lastSeen": "2026-12-12T01:53:55.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @patialavii \u2014 malware, phishing (https://x.com/patialavii/status/2131568196079821032\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion",
+    "type": "domain",
+    "firstSeen": "2026-12-12T02:36:33.000Z",
+    "lastSeen": "2026-12-12T02:36:33.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @skocherhan (https://x.com/skocherhan/status/2131578925419491477\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion",
+    "type": "url",
+    "firstSeen": "2026-12-12T02:36:33.000Z",
+    "lastSeen": "2026-12-12T02:36:33.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @skocherhan (https://x.com/skocherhan/status/2131578925419491477\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "ltikes-e.jnzxgg.com",
+    "type": "domain",
+    "firstSeen": "2026-12-12T03:38:42.000Z",
+    "lastSeen": "2026-12-12T03:38:42.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @masaomi346 \u2014 phishing (https://x.com/masaomi346/status/2131594567615234322\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://ltikes-e.jnzxgg.com/login-e.php",
+    "type": "url",
+    "firstSeen": "2026-12-12T03:38:42.000Z",
+    "lastSeen": "2026-12-12T03:38:42.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @masaomi346 \u2014 phishing (https://x.com/masaomi346/status/2131594567615234322\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://ltikes-e.jnzxgg.com/verify.php?next=%2Flogin-e.php",
+    "type": "url",
+    "firstSeen": "2026-12-12T04:00:51.000Z",
+    "lastSeen": "2026-12-12T04:00:51.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @PhishStats \u2014 phishing (https://x.com/PhishStats/status/2131600140729454720\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "103.124.107.147",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "138.68.41.165",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "167.104.97.64",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "168.144.139.48",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "198.211.100.122",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "47.111.107.38",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "47.97.105.84",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "85.155.149.11",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "89.117.1.152",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "162e733b7faacddeb01319ad7a35c05aca5954a2832e1b23aad39ec49f6138b2",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "2b7b145985ecffb2c57b965d5fb3efc2fa5f96f2246bdd6226921cf132812117",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "32265dba6092b3a07215cf747b4b74b5102c71121dbc517b536d1c8a2dc6e067",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "5291c6505d50e3d5797084929f250adddcc36f926bbe1bcf56af46c3bdae513c",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "8524fbc0d73e711e69d60c64f1f1b7bef35c986705880643dd4d5e17779e586d",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "86c594cadd28bae02a1e24e70b1de54e0858cd0cdc6f54047fba80a5924ed60b",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "95b115038debcff42c6fe6cf1a89e4072b3e03f360ef62460cffcf7f5f4bdda7",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "9a8e9d587b570d4074f1c8317b163aa8d0c566efd88f294d9d85bc7776352a28",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "b6d9d835f6ea5310e6c4d6766cead7645f87d07ea65050ac0e2ba9f5817321e7",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "be02ad3f4d5a213a1e081ed5760cc0f062dc1cd60d259c45cde1b02f3d934bf4",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "feddb10673b1a06b53de61fd871c66f13b199244ad3a58686a4d834674837838",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T05:55:35.000Z",
+    "lastSeen": "2026-12-12T05:55:35.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @LandscapeThreat (https://x.com/LandscapeThreat/status/2131629015769231664\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "yqjwpsxgijy25jsg6h7trxuacm0pycwx.lambda-url.ap-northeast-1.on.aws",
+    "type": "domain",
+    "firstSeen": "2026-12-12T06:18:22.000Z",
+    "lastSeen": "2026-12-12T06:18:22.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @harugasumi \u2014 phishing (https://x.com/harugasumi/status/2131634747894063202\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://yqjwpsxgijy25jsg6h7trxuacm0pycwx.lambda-url.ap-northeast-1.on.aws/kenpo",
+    "type": "url",
+    "firstSeen": "2026-12-12T06:18:22.000Z",
+    "lastSeen": "2026-12-12T06:18:22.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @harugasumi \u2014 phishing (https://x.com/harugasumi/status/2131634747894063202\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "592fd15b64b98395b159853b0343863f8fba74a5356d5c5c7a38622f2619aaca",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T06:18:22.000Z",
+    "lastSeen": "2026-12-12T06:18:22.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @harugasumi \u2014 phishing (https://x.com/harugasumi/status/2131634747894063202\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "xyj121.com",
+    "type": "domain",
+    "firstSeen": "2026-12-12T06:19:40.000Z",
+    "lastSeen": "2026-12-12T06:19:40.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @harugasumi (https://x.com/harugasumi/status/2131635075238551565\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://xyj121.com/vC35EKxDZ2.jp",
+    "type": "url",
+    "firstSeen": "2026-12-12T06:19:40.000Z",
+    "lastSeen": "2026-12-12T06:19:40.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @harugasumi (https://x.com/harugasumi/status/2131635075238551565\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "aistylesdvagent.com",
+    "type": "domain",
+    "firstSeen": "2026-12-12T06:19:40.000Z",
+    "lastSeen": "2026-12-12T06:19:40.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @harugasumi (https://x.com/harugasumi/status/2131635075238551565\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://aistylesdvagent.com/main.html",
+    "type": "url",
+    "firstSeen": "2026-12-12T06:19:40.000Z",
+    "lastSeen": "2026-12-12T06:19:40.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @harugasumi (https://x.com/harugasumi/status/2131635075238551565\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "coveragemywayo.com",
+    "type": "domain",
+    "firstSeen": "2026-12-12T06:19:40.000Z",
+    "lastSeen": "2026-12-12T06:19:40.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @harugasumi (https://x.com/harugasumi/status/2131635075238551565\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://coveragemywayo.com/main.html",
+    "type": "url",
+    "firstSeen": "2026-12-12T06:19:40.000Z",
+    "lastSeen": "2026-12-12T06:19:40.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @harugasumi (https://x.com/harugasumi/status/2131635075238551565\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "coveragsywayo.com",
+    "type": "domain",
+    "firstSeen": "2026-12-12T06:19:40.000Z",
+    "lastSeen": "2026-12-12T06:19:40.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @harugasumi (https://x.com/harugasumi/status/2131635075238551565\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://coveragsywayo.com/main.html",
+    "type": "url",
+    "firstSeen": "2026-12-12T06:19:40.000Z",
+    "lastSeen": "2026-12-12T06:19:40.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @harugasumi (https://x.com/harugasumi/status/2131635075238551565\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "newbuesirnesskit.com",
+    "type": "domain",
+    "firstSeen": "2026-12-12T06:19:40.000Z",
+    "lastSeen": "2026-12-12T06:19:40.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @harugasumi (https://x.com/harugasumi/status/2131635075238551565\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://newbuesirnesskit.com/main.html",
+    "type": "url",
+    "firstSeen": "2026-12-12T06:19:40.000Z",
+    "lastSeen": "2026-12-12T06:19:40.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @harugasumi (https://x.com/harugasumi/status/2131635075238551565\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "virtualfasditagent.com",
+    "type": "domain",
+    "firstSeen": "2026-12-12T06:19:40.000Z",
+    "lastSeen": "2026-12-12T06:19:40.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @harugasumi (https://x.com/harugasumi/status/2131635075238551565\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://virtualfasditagent.com/main.html",
+    "type": "url",
+    "firstSeen": "2026-12-12T06:19:40.000Z",
+    "lastSeen": "2026-12-12T06:19:40.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @harugasumi (https://x.com/harugasumi/status/2131635075238551565\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "43.167.86.238",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T06:19:40.000Z",
+    "lastSeen": "2026-12-12T06:19:40.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @harugasumi (https://x.com/harugasumi/status/2131635075238551565\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "43.167.88.107",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T06:19:40.000Z",
+    "lastSeen": "2026-12-12T06:19:40.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @harugasumi (https://x.com/harugasumi/status/2131635075238551565\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "lifemerovia.com",
+    "type": "domain",
+    "firstSeen": "2026-12-12T08:55:56.000Z",
+    "lastSeen": "2026-12-12T08:55:56.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @masaomi346 \u2014 malware, phishing (https://x.com/masaomi346/status/2131674401167094056\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://lifemerovia.com",
+    "type": "url",
+    "firstSeen": "2026-12-12T08:55:56.000Z",
+    "lastSeen": "2026-12-12T08:55:56.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @masaomi346 \u2014 malware, phishing (https://x.com/masaomi346/status/2131674401167094056\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "e15a516bf49e620ad620ad72d9ad4c5a04bec6ca96dc0ffdb54b19b4393a06ff",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T08:55:56.000Z",
+    "lastSeen": "2026-12-12T08:55:56.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @masaomi346 \u2014 malware, phishing (https://x.com/masaomi346/status/2131674401167094056\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "http://38.240.37.21:8041",
+    "type": "url",
+    "firstSeen": "2026-12-12T09:18:27.000Z",
+    "lastSeen": "2026-12-12T09:18:27.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @smica83 (https://x.com/smica83/status/2131680066614575586\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "shidobaby.com",
+    "type": "domain",
+    "firstSeen": "2026-12-12T09:18:27.000Z",
+    "lastSeen": "2026-12-12T09:18:27.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @smica83 (https://x.com/smica83/status/2131680066614575586\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "http://shidobaby.com",
+    "type": "url",
+    "firstSeen": "2026-12-12T09:18:27.000Z",
+    "lastSeen": "2026-12-12T09:18:27.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @smica83 (https://x.com/smica83/status/2131680066614575586\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "38.240.37.21",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T09:18:27.000Z",
+    "lastSeen": "2026-12-12T09:18:27.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @smica83 (https://x.com/smica83/status/2131680066614575586\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "7355870322539f33a58149570442173756cc5a6162d1b2bcc11cc022509133da",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T09:18:27.000Z",
+    "lastSeen": "2026-12-12T09:18:27.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @smica83 (https://x.com/smica83/status/2131680066614575586\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "yuhbvfd.eu.cc",
+    "type": "domain",
+    "firstSeen": "2026-12-12T09:22:12.000Z",
+    "lastSeen": "2026-12-12T09:22:12.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @masaomi346 \u2014 malware, phishing (https://x.com/masaomi346/status/2131681010719101052\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://yuhbvfd.eu.cc",
+    "type": "url",
+    "firstSeen": "2026-12-12T09:22:12.000Z",
+    "lastSeen": "2026-12-12T09:22:12.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @masaomi346 \u2014 malware, phishing (https://x.com/masaomi346/status/2131681010719101052\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "77c30bba5dfd378c9250c107e644b54f5014abf528ab6f70801b669a2bbcd721",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T09:22:12.000Z",
+    "lastSeen": "2026-12-12T09:22:12.000Z",
+    "tags": [
+      "malware",
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @masaomi346 \u2014 malware, phishing (https://x.com/masaomi346/status/2131681010719101052\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "212.43.147.164",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T09:52:51.000Z",
+    "lastSeen": "2026-12-12T09:52:51.000Z",
+    "tags": [
+      "c2",
+      "stealer",
+      "tweetfeed"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @Fact_Finder03 \u2014 c2, stealer (https://x.com/Fact_Finder03/status/2131688726661403003\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "b891211bc6d894ef9b71b63fa4ddfa2b3f0ad95eab27fe7d6c5e840b55e65f7c",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T09:52:51.000Z",
+    "lastSeen": "2026-12-12T09:52:51.000Z",
+    "tags": [
+      "c2",
+      "stealer",
+      "tweetfeed"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @Fact_Finder03 \u2014 c2, stealer (https://x.com/Fact_Finder03/status/2131688726661403003\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "193.239.84.190",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T09:56:14.000Z",
+    "lastSeen": "2026-12-12T09:56:14.000Z",
+    "tags": [
+      "c2",
+      "stealer",
+      "tweetfeed"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @Fact_Finder03 \u2014 c2, stealer (https://x.com/Fact_Finder03/status/2131689576955838936\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "45.61.158.64",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T10:49:41.000Z",
+    "lastSeen": "2026-12-12T10:49:41.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @Fact_Finder03 (https://x.com/Fact_Finder03/status/2131703028566856113\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "ff0e2978c55d10c9b000b0ce937894a2762046b0ed098550a0c8e2fdc950ab11",
+    "type": "sha256",
+    "firstSeen": "2026-12-12T11:08:52.000Z",
+    "lastSeen": "2026-12-12T11:08:52.000Z",
+    "tags": [
+      "tweetfeed"
+    ],
+    "categories": [],
+    "context": "TweetFeed entry by @smica83 (https://x.com/smica83/status/2131707854327337172\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "localauthoritymethod.com",
+    "type": "domain",
+    "firstSeen": "2026-12-12T12:01:07.000Z",
+    "lastSeen": "2026-12-12T12:01:07.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @PhishStats \u2014 phishing (https://x.com/PhishStats/status/2131721005198381084\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "https://localauthoritymethod.com/wp-includes/ID3/mailboxmt/",
+    "type": "url",
+    "firstSeen": "2026-12-12T12:01:07.000Z",
+    "lastSeen": "2026-12-12T12:01:07.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @PhishStats \u2014 phishing (https://x.com/PhishStats/status/2131721005198381084\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "68.178.207.42",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T12:01:07.000Z",
+    "lastSeen": "2026-12-12T12:01:07.000Z",
+    "tags": [
+      "phishing",
+      "tweetfeed"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "TweetFeed entry by @PhishStats \u2014 phishing (https://x.com/PhishStats/status/2131721005198381084\r)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "tweetfeed-csv",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "31.57.147.144",
+    "type": "ipv4",
+    "firstSeen": "2026-12-12T12:02:33.000Z",
+    "lastSeen": "2026-12-12T12:02:33.000Z",
+    "tags": [
+      "c2",
+      "rat",
+      "tweetfeed"
+    ],
+    "categories": [
+      "c2",
+      "malware"
+    ],
+    "context": "TweetFeed entry by @Fact_Finder03 \u2014 c2, rat (https://x.com/Fact_Finder03/status/2131721364545638430)",
+    "confidenceHint": 62
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "0.232.205.92.host.secureserver.net",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "105.186.213.188",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "112.237.51.216",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "113.99.201.29",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "115.51.104.46",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "115.57.231.194",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "117.223.140.135",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "119.99.248.66",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "123.12.9.238",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "123.5.188.44",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "125.42.119.250",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "144.31.53.142",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "171.213.231.188",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "175.175.93.147",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "182.112.41.50",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "182.120.13.58",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "182.127.179.145",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "193.187.94.15",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "216.126.86.106",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "220.202.90.33",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "222.138.232.82",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "27.204.199.141",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "31.76.241.46",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "41.142.43.253",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "42.229.218.217",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "42.239.235.207",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "45.5.88.205",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "59.96.137.253",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "60.22.179.250",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "62.82.237.213",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "88.119.151.142",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "bandizip.dev",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "farmhelper.org",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "meteorclientplus.com",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "malwarefilter-urlhaus-domains",
+    "sourceCategory": "community",
+    "feedUrl": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "script-six-tawny.vercel.app",
+    "type": "domain",
+    "tags": [
+      "malware",
+      "urlhaus",
+      "blocklist"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "URLhaus-derived malicious domain blocklist (malware-filter)",
+    "confidenceHint": 68
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "2.29.201.23",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "23.128.248.166",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "23.129.64.166",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "23.129.64.213",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "23.191.200.26",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "23.191.200.78",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "31.58.216.15",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "45.66.35.30",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "51.15.18.73",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "80.241.60.207",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "91.206.26.26",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "102.135.10.34",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "107.163.200.41",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "107.172.111.142",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "130.12.182.73",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "147.90.235.249",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "156.229.120.143",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "171.25.193.235",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "185.42.170.203",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "185.183.157.214",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "185.220.101.22",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "185.220.101.101",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "185.220.101.166",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "185.246.188.74",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "193.218.118.85",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "203.202.232.160",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "204.8.96.120",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "tor-exit-nodes",
+    "sourceCategory": "community",
+    "feedUrl": "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst",
+    "observedAt": "2026-12-12T00:00:00.000Z",
+    "value": "204.8.96.183",
+    "type": "ipv4",
+    "tags": [
+      "tor",
+      "exit-node",
+      "anonymizer"
+    ],
+    "categories": [
+      "tor"
+    ],
+    "context": "Tor network exit node (public exit relay list)",
+    "confidenceHint": 70
+  }
+]

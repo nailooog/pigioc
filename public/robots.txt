@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Pig IOC is a static threat-intelligence service. Data under /data/v1/ is
+# machine-readable and free to consume with attribution to the upstream sources.

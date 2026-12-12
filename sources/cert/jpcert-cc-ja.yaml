@@ -1,0 +1,32 @@
+# Pig IOC source: JPCERT/CC — Japanese RSS
+# Category: cert · Format: rss · Language: ja
+# Redistribution: not allowed · Enabled by default: yes
+id: "jpcert-cc-ja"
+name: "JPCERT/CC — Japanese RSS"
+category: "cert"
+format: "rss"
+url: "https://www.jpcert.or.jp/rss/jpcert.rdf"
+homepage: "https://www.jpcert.or.jp/"
+language: "ja"
+redistribute: false
+license:
+  name: "Copyright — JPCERT/CC copyright; no republication grant"
+  url: "https://www.jpcert.or.jp/terms.html"
+attribution: "JPCERT/CC (Japan Computer Emergency Response Team Coordination Center)"
+tags:
+  - "advisory"
+  - "malware"
+  - "apt"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "sha256"
+  - "cve"
+rateLimitMs: 3000
+maxRecords: 1000
+options:
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "article, .article-body, .article-content, .entry-content, .content, .field--name-body, .field-item, main"
+notes: "JPCERT/CC Japanese RDF feed (RSS 1.0); copyright-protected, used for local enrichment only."

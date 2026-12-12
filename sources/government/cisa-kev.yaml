@@ -1,0 +1,31 @@
+# Pig IOC source: CISA — Known Exploited Vulnerabilities catalog
+# Category: government · Format: json · Language: en
+# Redistribution: allowed · Enabled by default: yes
+id: "cisa-kev"
+name: "CISA — Known Exploited Vulnerabilities catalog"
+category: "government"
+format: "json"
+url: "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+homepage: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+language: "en"
+redistribute: true
+license:
+  name: "Public domain (U.S. Government work, 17 USC 105)"
+  url: "https://www.cisa.gov/privacy-and-use-policy"
+attribution: "CISA Known Exploited Vulnerabilities catalog — U.S. Government work, public domain"
+tags:
+  - "known-exploited"
+  - "vulnerability"
+  - "cve"
+iocTypes:
+  - "cve"
+rateLimitMs: 3000
+maxRecords: 5000
+options:
+  itemsPath: "vulnerabilities"
+  fields:
+    value: "cveID"
+    context: "vulnerabilityName"
+    firstSeen: "dateAdded"
+    category: "knownRansomwareCampaignUse"
+notes: "Authoritative U.S. catalog of actively exploited CVEs; CVE-only indicator type, public domain."

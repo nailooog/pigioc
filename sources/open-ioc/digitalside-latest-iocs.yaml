@@ -1,0 +1,24 @@
+# Pig IOC source: DigitalSide OSINT — latest IP list
+# Category: open-ioc · Format: txt · Language: en
+# Redistribution: not allowed · Enabled by default: no
+id: "digitalside-latest-iocs"
+name: "DigitalSide OSINT — latest IP list"
+category: "open-ioc"
+format: "txt"
+url: "https://osint.digitalside.it/Threat-Intel/lists/latestips.txt"
+homepage: "https://osint.digitalside.it/"
+language: "en"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — DigitalSide OSINT list terms (verify upstream licence before enabling)"
+  url: "https://osint.digitalside.it/"
+attribution: "DigitalSide OSINT threat-intel lists"
+tags:
+  - "malware"
+  - "suspicious"
+iocTypes:
+  - "ipv4"
+maxRecords: 5000
+options: {}
+notes: "Disabled: osint.digitalside.it timed out from our test environment (connection timeout on multiple attempts). Enable after verifying reachability and the upstream licence."

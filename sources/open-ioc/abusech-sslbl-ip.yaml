@@ -1,0 +1,25 @@
+# Pig IOC source: abuse.ch SSLBL — malicious SSL/TLS IP blocklist
+# Category: open-ioc · Format: txt · Language: en
+# Redistribution: allowed · Enabled by default: no
+id: "abusech-sslbl-ip"
+name: "abuse.ch SSLBL — malicious SSL/TLS IP blocklist"
+category: "open-ioc"
+format: "txt"
+url: "https://sslbl.abuse.ch/blacklist/sslipblacklist.txt"
+homepage: "https://sslbl.abuse.ch/blacklist/"
+language: "en"
+enabled: false
+redistribute: true
+license:
+  name: "CC0-1.0"
+  url: "https://creativecommons.org/publicdomain/zero/1.0/"
+attribution: "abuse.ch community datasets (CC0 1.0)"
+tags:
+  - "c2"
+  - "malware"
+iocTypes:
+  - "ipv4"
+rateLimitMs: 2000
+maxRecords: 20000
+options: {}
+notes: "Disabled: as of 2026-12-12 the published file contains only the comment header (retired/empty list upstream). Kept documented; the SSLBL certificate SHA1 list is enabled instead."

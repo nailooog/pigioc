@@ -1,0 +1,30 @@
+# Pig IOC source: Cloudflare Blog — security & threat research
+# Category: vendor · Format: rss · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "cloudflare-blog"
+name: "Cloudflare Blog — security & threat research"
+category: "vendor"
+format: "rss"
+url: "https://blog.cloudflare.com/rss/"
+homepage: "https://blog.cloudflare.com/"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — Cloudflare website terms; no republication grant"
+  url: "https://www.cloudflare.com/website-terms/"
+attribution: "Cloudflare Blog"
+tags:
+  - "ddos"
+  - "botnet"
+  - "phishing"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+rateLimitMs: 3000
+maxRecords: 2000
+options:
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "article, .post-content, .entry-content, .content, main"
+notes: "Cloudflare security blog RSS; selected posts contain attack infrastructure, facts only."

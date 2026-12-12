@@ -1,0 +1,31 @@
+# Pig IOC source: Seebug Paper (知道创宇)
+# Category: research · Format: rss · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: yes
+id: "seebug-paper"
+name: "Seebug Paper (知道创宇)"
+category: "research"
+format: "rss"
+url: "https://paper.seebug.org/rss/"
+homepage: "https://paper.seebug.org/"
+language: "zh-CN"
+redistribute: false
+license:
+  name: "Copyright — Seebug Paper (Knownsec) copyright; no republication grant"
+  url: "https://paper.seebug.org/"
+attribution: "Seebug Paper (知道创宇)"
+tags:
+  - "vulnerability"
+  - "exploit"
+  - "cve"
+iocTypes:
+  - "cve"
+  - "ipv4"
+  - "domain"
+  - "url"
+rateLimitMs: 4000
+maxRecords: 1000
+options:
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: ".content, article, .article-content"
+notes: "Chinese vulnerability-research paper RSS; facts only and not republished."

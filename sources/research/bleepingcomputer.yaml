@@ -1,0 +1,32 @@
+# Pig IOC source: BleepingComputer
+# Category: research · Format: rss · Language: en
+# Redistribution: not allowed · Enabled by default: no
+id: "bleepingcomputer"
+name: "BleepingComputer"
+category: "research"
+format: "rss"
+url: "https://www.bleepingcomputer.com/feed/"
+homepage: "https://www.bleepingcomputer.com/"
+language: "en"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — BleepingComputer copyright; no republication grant"
+  url: "https://www.bleepingcomputer.com/"
+attribution: "BleepingComputer"
+tags:
+  - "malware"
+  - "ransomware"
+  - "vulnerability"
+iocTypes:
+  - "cve"
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "sha256"
+maxRecords: 500
+options:
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "article, .entry-content, .post-content, .article-content, .content, main"
+notes: "Disabled: bleepingcomputer.com returns HTTP 403 with a bot challenge to automated clients from our environment."

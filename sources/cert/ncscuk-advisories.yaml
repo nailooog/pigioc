@@ -1,0 +1,29 @@
+# Pig IOC source: NCSC UK — advisories and guidance
+# Category: cert · Format: rss · Language: en
+# Redistribution: allowed · Enabled by default: yes
+id: "ncscuk-advisories"
+name: "NCSC UK — advisories and guidance"
+category: "cert"
+format: "rss"
+url: "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"
+homepage: "https://www.ncsc.gov.uk/"
+language: "en"
+redistribute: true
+license:
+  name: "OGL-3.0 (Open Government Licence)"
+  url: "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+attribution: "© Crown copyright, National Cyber Security Centre, licensed under the Open Government Licence v3.0"
+tags:
+  - "advisory"
+  - "vulnerability"
+iocTypes:
+  - "domain"
+  - "ipv4"
+  - "cve"
+rateLimitMs: 3000
+maxRecords: 2000
+options:
+  fetchArticles: true
+  maxArticles: 8
+  articleContentSelector: "article, .article-body, .article-content, .entry-content, .content, .field--name-body, .field-item, main"
+notes: "NCSC UK full RSS feed (reports, guidance, blog posts); OGL v3.0 allows reuse with attribution."

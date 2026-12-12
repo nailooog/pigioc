@@ -1,0 +1,1 @@
+{"data": {"items": [{"indicator": "evil-c2.test-domain.top", "threat_type": "botnet_cc", "malware_printable": "Dridex", "first_seen": "2026-01-01T00:00:00Z", "confidence_level": 75, "tags": ["exe"]}, {"indicator": "hxxps://bad[.]test-domain[.]top/x", "ioc_type": "url", "threat_type": "payload_delivery", "first_seen": "2026-01-02T00:00:00Z"}]}}

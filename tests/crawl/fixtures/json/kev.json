@@ -1,0 +1,1 @@
+{"title": "CISA Known Exploited Vulnerabilities", "count": 2, "vulnerabilities": [{"cveID": "CVE-2026-140097", "vulnerabilityName": "Example improper encoding", "dateAdded": "2026-12-11", "knownRansomwareCampaignUse": "Unknown"}, {"cveID": "CVE-2025-0001", "vulnerabilityName": "Old exploited bug", "dateAdded": "2025-01-01", "knownRansomwareCampaignUse": "Known"}]}

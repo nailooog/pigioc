@@ -1,0 +1,33 @@
+# Pig IOC source: abuse.ch Feodo Tracker — botnet C2 IP blocklist (JSON)
+# Category: open-ioc · Format: json · Language: en
+# Redistribution: allowed · Enabled by default: yes
+id: "abusech-feodo-ipblocklist-json"
+name: "abuse.ch Feodo Tracker — botnet C2 IP blocklist (JSON)"
+category: "open-ioc"
+format: "json"
+url: "https://feodotracker.abuse.ch/downloads/ipblocklist.json"
+homepage: "https://feodotracker.abuse.ch/"
+language: "en"
+redistribute: true
+license:
+  name: "CC0-1.0"
+  url: "https://creativecommons.org/publicdomain/zero/1.0/"
+attribution: "abuse.ch community datasets (CC0 1.0)"
+tags:
+  - "c2"
+  - "botnet"
+  - "malware"
+iocTypes:
+  - "ipv4"
+rateLimitMs: 2000
+maxRecords: 20000
+options:
+  itemsPath: "$"
+  fields:
+    value: "ip_address"
+    category: "malware"
+    family: "malware"
+    firstSeen: "first_seen"
+    lastSeen: "last_online"
+    context: "status"
+notes: "JSON variant of the Feodo Tracker blocklist with malware family and first/last seen metadata."

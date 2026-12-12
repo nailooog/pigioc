@@ -1,0 +1,31 @@
+# Pig IOC source: CyberScoop
+# Category: research · Format: rss · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "cyberscoop"
+name: "CyberScoop"
+category: "research"
+format: "rss"
+url: "https://cyberscoop.com/feed/"
+homepage: "https://cyberscoop.com/"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — CyberScoop copyright; no republication grant"
+  url: "https://cyberscoop.com/"
+attribution: "CyberScoop"
+tags:
+  - "apt"
+  - "policy"
+  - "cybercrime"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "cve"
+rateLimitMs: 3000
+maxRecords: 1000
+options:
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "article, .entry-content, .post-content, .article-content, .content, main"
+notes: "U.S. cybersecurity news RSS; facts only and not republished."

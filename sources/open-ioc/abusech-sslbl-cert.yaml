@@ -1,0 +1,28 @@
+# Pig IOC source: abuse.ch SSLBL — malicious SSL certificate SHA1 blacklist
+# Category: open-ioc · Format: csv · Language: en
+# Redistribution: allowed · Enabled by default: yes
+id: "abusech-sslbl-cert"
+name: "abuse.ch SSLBL — malicious SSL certificate SHA1 blacklist"
+category: "open-ioc"
+format: "csv"
+url: "https://sslbl.abuse.ch/blacklist/sslblacklist.csv"
+homepage: "https://sslbl.abuse.ch/blacklist/"
+language: "en"
+redistribute: true
+license:
+  name: "CC0-1.0"
+  url: "https://creativecommons.org/publicdomain/zero/1.0/"
+attribution: "abuse.ch community datasets (CC0 1.0)"
+tags:
+  - "c2"
+  - "malware"
+iocTypes:
+  - "sha1"
+rateLimitMs: 2000
+maxRecords: 30000
+options:
+  columns:
+    value: "SHA1"
+    firstSeen: "Listingdate"
+    context: "Listingreason"
+notes: "CSV of SHA1 certificate fingerprints linked to malware C2; hashes are the primary indicator type."

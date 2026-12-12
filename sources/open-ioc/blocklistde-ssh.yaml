@@ -1,0 +1,24 @@
+# Pig IOC source: blocklist.de — SSH brute-force IPs
+# Category: open-ioc · Format: txt · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "blocklistde-ssh"
+name: "blocklist.de — SSH brute-force IPs"
+category: "open-ioc"
+format: "txt"
+url: "https://lists.blocklist.de/lists/ssh.txt"
+homepage: "https://www.blocklist.de/en/index.html"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — blocklist.de terms (free for non-commercial use; no republication grant)"
+  url: "https://www.blocklist.de/en/index.html"
+attribution: "blocklist.de community report feed"
+tags:
+  - "bruteforce"
+  - "scanner"
+iocTypes:
+  - "ipv4"
+rateLimitMs: 3000
+maxRecords: 10000
+options: {}
+notes: "SSH brute-force reporting subset of blocklist.de; non-commercial use only, not republished."

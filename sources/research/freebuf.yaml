@@ -1,0 +1,30 @@
+# Pig IOC source: FreeBuf 安全资讯
+# Category: research · Format: rss · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: yes
+id: "freebuf"
+name: "FreeBuf 安全资讯"
+category: "research"
+format: "rss"
+url: "https://www.freebuf.com/feed"
+homepage: "https://www.freebuf.com/"
+language: "zh-CN"
+redistribute: false
+license:
+  name: "Copyright — FreeBuf (斗象科技) copyright; no republication grant"
+  url: "https://www.freebuf.com/"
+attribution: "FreeBuf 安全资讯"
+tags:
+  - "malware"
+  - "vulnerability"
+  - "apt"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "sha256"
+  - "cve"
+rateLimitMs: 4000
+maxRecords: 1000
+options:
+  fetchArticles: false
+notes: "Chinese security media RSS; article bodies are client-rendered (Nuxt) so only the RSS summaries are parsed for IOCs. Facts only, never republished."

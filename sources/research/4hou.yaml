@@ -1,0 +1,31 @@
+# Pig IOC source: 嘶吼 4Hou (security news via RSS)
+# Category: research · Format: rss · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: no
+id: "4hou"
+name: "嘶吼 4Hou (security news via RSS)"
+category: "research"
+format: "rss"
+url: "https://www.4hou.com/feed"
+homepage: "https://www.4hou.com/"
+language: "zh-CN"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — 4hou copyright; robots.txt Content-Signal restricts AI use"
+  url: "https://www.4hou.com/"
+attribution: "嘶吼 4Hou"
+tags:
+  - "malware"
+  - "apt"
+  - "vulnerability"
+iocTypes:
+  - "cve"
+  - "ipv4"
+  - "domain"
+  - "url"
+maxRecords: 500
+options:
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: ".article-content, .content, article"
+notes: "Disabled: 4hou robots.txt publishes Content-Signal: ai-train=no, use=reference. Crawling for fact extraction is plausibly covered by user-agent Allow, but we keep it off by default and document the restriction."

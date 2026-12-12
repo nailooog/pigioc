@@ -1,0 +1,76 @@
+name: CI
+
+# Lint-free continuous integration for Pig IOC.
+#
+#   npm ci -> typecheck -> unit tests -> source-catalog validation
+#          -> rebuild the committed seed (must be byte-identical) -> verify it
+#          -> production build once the UI exists
+#
+# The seed rebuild is a determinism gate: a stale `public/data/v1` fails CI.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NODE_VERSION: '22'
+
+jobs:
+  checks:
+    name: Typecheck, tests, seed and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Validate source catalog
+        run: npm run sources:validate
+
+      - name: Check i18n locales
+        run: npm run i18n:check
+
+      - name: Rebuild committed seed (determinism gate)
+        run: |
+          set -o pipefail
+          npm run data:seed
+          if ! git diff --exit-code -- public/data/v1; then
+            echo "::error::committed seed is stale: run 'npm run data:seed' and commit public/data/v1"
+            exit 1
+          fi
+          echo "Committed seed matches a fresh deterministic build." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Verify committed seed
+        run: npm run data:verify -- --seed
+
+      - name: Production build (requires the UI)
+        if: ${{ hashFiles('src/main.tsx') != '' }}
+        run: npm run build
+
+      - name: Production build skipped
+        if: ${{ hashFiles('src/main.tsx') == '' }}
+        run: echo "::warning::UI entry point src/main.tsx not present yet; skipping the production build."

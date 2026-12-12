@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Example IOC feed</title>
+    <link>https://example.org/</link>
+    <item>
+      <title>New C2 at hxxp://evil[.]test-domain[.]top/gate</title>
+      <link>https://example.org/posts/1</link>
+      <description><![CDATA[<p>The malware family <b>LockBit</b> uses 45.155.205.233 and CVE-2024-3400.</p>]]></description>
+      <pubDate>Mon, 01 Jan 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Plain item</title>
+      <link>/posts/2</link>
+      <description>phishing domain bad-login.test-domain.top</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,31 @@
+# Pig IOC source: CERT-EU — threat intelligence publications
+# Category: cert · Format: rss · Language: en
+# Redistribution: allowed · Enabled by default: yes
+id: "cert-eu-threat-intelligence"
+name: "CERT-EU — threat intelligence publications"
+category: "cert"
+format: "rss"
+url: "https://cert.europa.eu/publications/threat-intelligence-rss"
+homepage: "https://cert.europa.eu/publications/threat-intelligence"
+language: "en"
+redistribute: true
+license:
+  name: "CC-BY-4.0"
+  url: "https://creativecommons.org/licenses/by/4.0/"
+attribution: "CERT-EU (European Union), CC BY 4.0 reuse under Commission Decision 2011/833/EU"
+tags:
+  - "advisory"
+  - "apt"
+  - "malware"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "cve"
+rateLimitMs: 3000
+maxRecords: 2000
+options:
+  fetchArticles: true
+  maxArticles: 8
+  articleContentSelector: "article, .article-body, .article-content, .entry-content, .content, .field--name-body, .field-item, main"
+notes: "CERT-EU threat-intelligence publications RSS; EC reuse policy authorises CC BY 4.0 reuse."

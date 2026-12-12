@@ -1,0 +1,31 @@
+# Pig IOC source: SecurityWeek
+# Category: research · Format: rss · Language: en
+# Redistribution: not allowed · Enabled by default: no
+id: "securityweek"
+name: "SecurityWeek"
+category: "research"
+format: "rss"
+url: "https://www.securityweek.com/feed/"
+homepage: "https://www.securityweek.com/"
+language: "en"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — SecurityWeek copyright; no republication grant"
+  url: "https://www.securityweek.com/"
+attribution: "SecurityWeek"
+tags:
+  - "vulnerability"
+  - "malware"
+  - "cve"
+iocTypes:
+  - "cve"
+  - "ipv4"
+  - "domain"
+  - "url"
+maxRecords: 500
+options:
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "article, .entry-content, .post-content, .article-content, .content, main"
+notes: "Disabled: securityweek.com returns HTTP 403 (bot challenge) to automated clients from our environment."

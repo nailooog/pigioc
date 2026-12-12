@@ -1,0 +1,5 @@
+# hosts blocklist
+0.0.0.0 malware.test-domain.top
+127.0.0.1 phishing.test-domain.top # credential harvesting
+:: another.test-domain.top
+# 0.0.0.0 ignored.test-domain.top

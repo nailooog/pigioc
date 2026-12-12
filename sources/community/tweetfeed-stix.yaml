@@ -1,0 +1,30 @@
+# Pig IOC source: TweetFeed — community IOCs (STIX 2.1)
+# Category: community · Format: stix · Language: en
+# Redistribution: allowed · Enabled by default: yes
+id: "tweetfeed-stix"
+name: "TweetFeed — community IOCs (STIX 2.1)"
+category: "community"
+format: "stix"
+url: "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/stix/today.json"
+homepage: "https://tweetfeed.live/"
+language: "en"
+redistribute: true
+license:
+  name: "CC0-1.0"
+  url: "https://creativecommons.org/publicdomain/zero/1.0/"
+attribution: "TweetFeed by 0xDanielLopez, CC0 1.0"
+tags:
+  - "community"
+  - "ioc"
+  - "aggregated"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "md5"
+  - "sha1"
+  - "sha256"
+rateLimitMs: 2000
+maxRecords: 5000
+options: {}
+notes: "Daily STIX 2.1 bundle of IOCs shared by the infosec community on Twitter/X (CC0 data feeds)."

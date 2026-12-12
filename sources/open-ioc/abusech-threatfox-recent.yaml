@@ -1,0 +1,41 @@
+# Pig IOC source: abuse.ch ThreatFox — recent IOCs
+# Category: open-ioc · Format: csv · Language: en
+# Redistribution: not allowed by current terms · Enabled by default: no
+id: "abusech-threatfox-recent"
+name: "abuse.ch ThreatFox — recent IOCs"
+category: "open-ioc"
+format: "csv"
+url: "https://threatfox-api.abuse.ch/v2/files/exports/${ABUSECH_AUTH_KEY}/recent.csv"
+homepage: "https://threatfox.abuse.ch/"
+language: "en"
+redistribute: false
+enabled: false
+license:
+  name: "abuse.ch Terms of Use / Fair Use Policy"
+  url: "https://abuse.ch/terms-of-use/"
+attribution: "abuse.ch — ThreatFox; current Terms of Use grant CC0 only to Feodo Tracker, SSL Blacklist and YARAify"
+tags:
+  - "c2"
+  - "malware"
+  - "botnet"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "md5"
+  - "sha1"
+  - "sha256"
+rateLimitMs: 10000
+timeoutMs: 60000
+maxRecords: 20000
+options:
+  columns:
+    value: "ioc"
+    type: "ioc_type"
+    category: "threat_type"
+    family: "malware_printable"
+    firstSeen: "first_seen"
+    lastSeen: "last_seen"
+    confidence: "confidence_level"
+    tags: "tags"
+notes: "Disabled pending an explicit redistribution grant: current abuse.ch ToU restrict copying/derivatives and require a paid Spamhaus subscription for commercial use. Requires the free abuse.ch Auth-Key (ABUSECH_AUTH_KEY); new export URL form since 2026-10-21. Covers ip:port, domain, URL and hash IOCs."

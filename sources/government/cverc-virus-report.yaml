@@ -1,0 +1,31 @@
+# Pig IOC source: 国家计算机病毒应急处理中心 — 流行病毒预报 (CVERC monthly virus report)
+# Category: government · Format: html-list · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: no
+id: "cverc-virus-report"
+name: "国家计算机病毒应急处理中心 — 流行病毒预报 (CVERC monthly virus report)"
+category: "government"
+format: "html-list"
+url: "https://www.cverc.org.cn/"
+homepage: "https://www.cverc.org.cn/"
+language: "zh-CN"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — CVERC (国家计算机病毒应急处理中心) copyright; factual extraction only"
+  url: "https://www.cverc.org.cn/"
+attribution: "国家计算机病毒应急处理中心 CVERC"
+tags:
+  - "malware"
+  - "botnet"
+iocTypes:
+  - "domain"
+  - "ipv4"
+  - "sha256"
+rateLimitMs: 4000
+maxRecords: 200
+options:
+  itemSelector: "a[href*=\"yubao_\"]"
+  fetchArticles: true
+  maxArticles: 2
+  articleContentSelector: "#BodyLabel, .detail, .content, .TRS_Editor, .text, article"
+notes: "Disabled: the monthly 病毒预报 pages are narrative/image-heavy reports that produced no extractable IOCs in the live check; the ransomware-news list is enabled instead."

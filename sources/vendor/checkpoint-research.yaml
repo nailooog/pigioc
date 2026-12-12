@@ -1,0 +1,32 @@
+# Pig IOC source: Check Point Research
+# Category: vendor · Format: rss · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "checkpoint-research"
+name: "Check Point Research"
+category: "vendor"
+format: "rss"
+url: "https://research.checkpoint.com/feed/"
+homepage: "https://research.checkpoint.com/"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — Check Point Research copyright; no republication grant"
+  url: "https://research.checkpoint.com/"
+attribution: "Check Point Research"
+tags:
+  - "malware"
+  - "apt"
+  - "phishing"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "sha256"
+  - "cve"
+rateLimitMs: 3000
+maxRecords: 2000
+options:
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "article, .entry-content, .post-content, .content, main"
+notes: "Check Point Research RSS; IOC-rich articles, facts only and not republished."

@@ -1,0 +1,28 @@
+# Pig IOC source: CERT-FR — alerts and advisories
+# Category: cert · Format: rss · Language: fr
+# Redistribution: allowed · Enabled by default: yes
+id: "certfr-advisories"
+name: "CERT-FR — alerts and advisories"
+category: "cert"
+format: "rss"
+url: "https://cert.cyber.gouv.fr/feed/"
+homepage: "https://www.cert.ssi.gouv.fr/"
+language: "fr"
+redistribute: true
+license:
+  name: "Licence Ouverte 2.0 (Etalab open licence)"
+  url: "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+attribution: "CERT-FR (ANSSI), Licence Ouverte 2.0 / Open Licence"
+tags:
+  - "advisory"
+  - "vulnerability"
+  - "exploit"
+iocTypes:
+  - "cve"
+rateLimitMs: 3000
+maxRecords: 2000
+options:
+  fetchArticles: true
+  maxArticles: 8
+  articleContentSelector: "article, .article-body, .article-content, .entry-content, .content, .field--name-body, .field-item, main"
+notes: "French government CERT advisories; Licence Ouverte 2.0 permits reuse with attribution."

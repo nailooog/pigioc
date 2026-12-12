@@ -1,0 +1,25 @@
+# Pig IOC source: CINS Army — bad guy IP list
+# Category: open-ioc · Format: txt · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "cins-badguys"
+name: "CINS Army — bad guy IP list"
+category: "open-ioc"
+format: "txt"
+url: "https://cinsscore.com/list/ci-badguys.txt"
+homepage: "https://cinsscore.com/"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — CINS Army list terms (non-commercial use)"
+  url: "https://cinsscore.com/"
+attribution: "CINS Army (collective intelligence network security)"
+tags:
+  - "scanner"
+  - "bruteforce"
+  - "suspicious"
+iocTypes:
+  - "ipv4"
+rateLimitMs: 3000
+maxRecords: 15000
+options: {}
+notes: "IPs with malicious activity reported by CINS sensors; non-commercial use, not republished."

@@ -1,0 +1,207 @@
+[
+  {
+    "sourceId": "source-alpha",
+    "sourceCategory": "open-ioc",
+    "sourceUrl": "https://alpha.example/",
+    "feedUrl": "https://alpha.example/feed.json",
+    "value": "1.2.3.4",
+    "type": "ipv4",
+    "observedAt": "2026-01-05T00:00:00.000Z",
+    "firstSeen": "2025-12-01T00:00:00.000Z",
+    "lastSeen": "2026-01-05T00:00:00.000Z",
+    "tags": [
+      "c2",
+      "emotet"
+    ],
+    "categories": [
+      "c2"
+    ],
+    "family": "Emotet",
+    "context": "Emotet C2 server seen beaconing",
+    "confidenceHint": 75
+  },
+  {
+    "sourceId": "source-beta",
+    "sourceCategory": "cert",
+    "sourceUrl": "https://beta.example/",
+    "feedUrl": "https://beta.example/alerts.txt",
+    "value": "1.2.3.4",
+    "type": "ipv4",
+    "observedAt": "2026-01-05T00:00:00.000Z",
+    "firstSeen": "2025-12-15T00:00:00.000Z",
+    "lastSeen": "2026-01-04T00:00:00.000Z",
+    "tags": [
+      "botnet"
+    ],
+    "categories": [
+      "botnet"
+    ],
+    "context": "Botnet C2 infrastructure reported by CERT",
+    "confidenceHint": 80
+  },
+  {
+    "sourceId": "source-alpha",
+    "sourceCategory": "open-ioc",
+    "sourceUrl": "https://alpha.example/",
+    "feedUrl": "https://alpha.example/feed.json",
+    "value": "evil-example.com",
+    "type": "domain",
+    "observedAt": "2026-01-05T00:00:00.000Z",
+    "firstSeen": "2026-01-02T00:00:00.000Z",
+    "lastSeen": "2026-01-05T00:00:00.000Z",
+    "tags": [
+      "phishing"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "Fake login page for credential phishing",
+    "confidenceHint": 70
+  },
+  {
+    "sourceId": "source-beta",
+    "sourceCategory": "cert",
+    "sourceUrl": "https://beta.example/",
+    "feedUrl": "https://beta.example/alerts.txt",
+    "value": "evil-example[.]com",
+    "type": "domain",
+    "observedAt": "2026-01-05T00:00:00.000Z",
+    "firstSeen": "2026-01-03T00:00:00.000Z",
+    "lastSeen": "2026-01-04T00:00:00.000Z",
+    "tags": [
+      "phishing"
+    ],
+    "categories": [
+      "phishing"
+    ],
+    "context": "Phishing domain",
+    "confidenceHint": 85
+  },
+  {
+    "sourceId": "source-gamma",
+    "sourceCategory": "government",
+    "sourceUrl": "https://gamma.example/",
+    "feedUrl": "https://gamma.example/kev.json",
+    "value": "CVE-2024-1234",
+    "type": "cve",
+    "observedAt": "2026-01-05T00:00:00.000Z",
+    "firstSeen": "2026-01-02T00:00:00.000Z",
+    "lastSeen": "2026-01-02T00:00:00.000Z",
+    "tags": [
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ],
+    "cves": [
+      "CVE-2024-1234"
+    ],
+    "context": "Known exploited vulnerability in example product",
+    "confidenceHint": 95
+  },
+  {
+    "sourceId": "source-alpha",
+    "sourceCategory": "open-ioc",
+    "sourceUrl": "https://alpha.example/",
+    "feedUrl": "https://alpha.example/feed.json",
+    "value": "hxxps://evil-example[.]com/payload",
+    "type": "url",
+    "observedAt": "2026-01-05T00:00:00.000Z",
+    "firstSeen": "2026-01-01T00:00:00.000Z",
+    "lastSeen": "2026-01-05T00:00:00.000Z",
+    "tags": [
+      "malware"
+    ],
+    "categories": [
+      "malware-distribution"
+    ],
+    "context": "Malware distribution URL delivering a loader",
+    "confidenceHint": 65
+  },
+  {
+    "sourceId": "source-beta",
+    "sourceCategory": "cert",
+    "sourceUrl": "https://beta.example/",
+    "feedUrl": "https://beta.example/alerts.txt",
+    "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "type": "sha256",
+    "observedAt": "2026-01-05T00:00:00.000Z",
+    "firstSeen": "2026-01-01T00:00:00.000Z",
+    "lastSeen": "2026-01-05T00:00:00.000Z",
+    "tags": [
+      "malware"
+    ],
+    "categories": [
+      "malware"
+    ],
+    "context": "Malware payload hash",
+    "confidenceHint": 80
+  },
+  {
+    "sourceId": "source-alpha",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://alpha.example/feed.json",
+    "value": "10.0.0.5",
+    "type": "ipv4",
+    "observedAt": "2026-01-05T00:00:00.000Z"
+  },
+  {
+    "sourceId": "source-alpha",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://alpha.example/feed.json",
+    "value": "localhost",
+    "observedAt": "2026-01-05T00:00:00.000Z"
+  },
+  {
+    "sourceId": "source-private",
+    "sourceCategory": "community",
+    "feedUrl": "https://private.example/list.txt",
+    "value": "5.6.7.8",
+    "type": "ipv4",
+    "observedAt": "2026-01-05T00:00:00.000Z"
+  },
+  {
+    "sourceId": "source-alpha",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://alpha.example/feed.json",
+    "value": "8.8.8.8",
+    "type": "ipv4",
+    "observedAt": "2026-01-05T00:00:00.000Z",
+    "tags": [
+      "dns"
+    ],
+    "context": "Public resolver appeared in a log"
+  },
+  {
+    "sourceId": "source-gamma",
+    "sourceCategory": "government",
+    "feedUrl": "https://gamma.example/kev.json",
+    "value": "CVE-2023-1111",
+    "type": "cve",
+    "observedAt": "2026-01-05T00:00:00.000Z",
+    "firstSeen": "2024-01-01T00:00:00.000Z",
+    "lastSeen": "2024-01-01T00:00:00.000Z",
+    "tags": [
+      "known-exploited"
+    ],
+    "categories": [
+      "exploit"
+    ]
+  },
+  {
+    "sourceId": "source-alpha",
+    "sourceCategory": "open-ioc",
+    "feedUrl": "https://alpha.example/feed.json",
+    "value": "9.9.9.9",
+    "type": "ipv4",
+    "observedAt": "2030-01-01T00:00:00.000Z"
+  },
+  {
+    "sourceId": "source-beta",
+    "sourceCategory": "cert",
+    "feedUrl": "https://beta.example/alerts.txt",
+    "value": "evil.exe",
+    "type": "domain",
+    "observedAt": "2026-01-05T00:00:00.000Z"
+  }
+]

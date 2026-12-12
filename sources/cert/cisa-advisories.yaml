@@ -1,0 +1,29 @@
+# Pig IOC source: CISA — cybersecurity advisories
+# Category: cert · Format: rss · Language: en
+# Redistribution: allowed · Enabled by default: yes
+id: "cisa-advisories"
+name: "CISA — cybersecurity advisories"
+category: "cert"
+format: "rss"
+url: "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+homepage: "https://www.cisa.gov/cybersecurity-advisories"
+language: "en"
+redistribute: true
+license:
+  name: "Public domain (U.S. Government work, 17 USC 105)"
+  url: "https://www.cisa.gov/privacy-and-use-policy"
+attribution: "CISA (U.S. Cybersecurity and Infrastructure Security Agency) — U.S. Government work, public domain"
+tags:
+  - "advisory"
+  - "vulnerability"
+  - "exploit"
+iocTypes:
+  - "cve"
+rateLimitMs: 3000
+timeoutMs: 60000
+maxRecords: 2000
+options:
+  fetchArticles: true
+  maxArticles: 8
+  articleContentSelector: "article, .article-body, .article-content, .entry-content, .content, .field--name-body, .field-item, main"
+notes: "CISA advisory RSS (all types); mostly CVE/vulnerability context, IOCs extracted from advisory pages."

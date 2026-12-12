@@ -1,0 +1,31 @@
+# Pig IOC source: 国家网络安全通报中心 (WeChat public account via bridge)
+# Category: wechat · Format: wechat-rss · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: no
+id: "wechat-national-security-report"
+name: "国家网络安全通报中心 (WeChat public account via bridge)"
+category: "wechat"
+format: "wechat-rss"
+url: "https://wechat2rss.xlab.app/feed/REPLACE_WITH_ACCOUNT_FEED_ID.xml"
+homepage: "https://wechat2rss.xlab.app/"
+language: "zh-CN"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — WeChat article copyright; bridge operator terms apply"
+  url: "https://wechat2rss.xlab.app/"
+attribution: "国家网络安全通报中心 (WeChat official account), delivered through a wechat2rss bridge"
+tags:
+  - "advisory"
+  - "supply-chain"
+  - "malware"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "cve"
+maxRecords: 500
+options:
+  fetchArticles: true
+  maxArticles: 10
+  articleContentSelector: ".rich_media_content, #js_content, article"
+notes: "Disabled by default: configure the bridge feed URL for the 国家网络安全通报中心 account (CAC), verify the bridge operator terms, then enable. Direct mp.weixin.qq.com scraping is not implemented."

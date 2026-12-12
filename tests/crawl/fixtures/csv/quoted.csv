@@ -1,0 +1,3 @@
+"indicator","threat","first_seen","comment"
+"1.2.3.4","malware_download","2026-01-01","C2, ""quoted"" comment"
+"evil.test-domain.top","phishing","2026-01-02","login page"

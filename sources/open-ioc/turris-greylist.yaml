@@ -1,0 +1,30 @@
+# Pig IOC source: Turris Sentinel — greylist (attacking IPs)
+# Category: open-ioc · Format: csv · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "turris-greylist"
+name: "Turris Sentinel — greylist (attacking IPs)"
+category: "open-ioc"
+format: "csv"
+url: "https://view.sentinel.turris.cz/greylist-data/greylist-latest.csv"
+homepage: "https://view.sentinel.turris.cz/"
+language: "en"
+redistribute: false
+license:
+  name: "CC-BY-NC-SA-4.0"
+  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+attribution: "Turris Sentinel greylist, © CZ.NIC Association, CC BY-NC-SA 4.0"
+tags:
+  - "scanner"
+  - "bruteforce"
+  - "suspicious"
+iocTypes:
+  - "ipv4"
+  - "ipv6"
+rateLimitMs: 3000
+timeoutMs: 60000
+maxRecords: 15000
+options:
+  columns:
+    value: "Address"
+    tags: "Tags"
+notes: "Honeypot-observed greylisted addresses with service tags; CC BY-NC-SA 4.0 forbids commercial reuse, not republished."

@@ -1,0 +1,116 @@
+name: Deploy
+
+# Builds the static Pig IOC site and deploys it to GitHub Pages.
+#
+# Triggers:
+#  - pushes to main,
+#  - manual dispatch,
+#  - successful completion of the "Sync Intel" workflow (fresh dataset).
+#
+# The workflow downloads the latest `ioc-data` release asset, extracts
+# `data/v1` into `public/data/v1`, verifies it, builds the site and deploys to
+# Pages. When the release asset is unavailable it falls back to the committed
+# seed dataset with a loud warning.
+#
+# Forks: enable Pages with "GitHub Actions" as the source and set the
+# `VITE_BASE` repository variable when hosting under a custom path/domain
+# (see docs/DEPLOYMENT.md).
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Sync Intel"]
+    types: [completed]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  NODE_VERSION: '22'
+
+jobs:
+  build:
+    name: Build static site
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_branch || github.ref }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Download latest dataset release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p .release
+          if gh release download ioc-data --pattern 'ioc-data.tar.gz*' --dir .release --clobber; then
+            (cd .release && sha256sum -c ioc-data.tar.gz.sha256)
+            rm -rf public/data/v1 .release/data .release/exports
+            tar -xzf .release/ioc-data.tar.gz -C .release
+            mkdir -p public/data
+            cp -R .release/data/v1 public/data/v1
+            echo "USED_RELEASE=true" >> "$GITHUB_ENV"
+            echo "::notice::Deploying the freshly published ioc-data release"
+          else
+            echo "::warning::ioc-data release asset unavailable; falling back to the committed seed dataset"
+            echo "USED_RELEASE=false" >> "$GITHUB_ENV"
+          fi
+
+      - name: Verify dataset
+        run: |
+          set -euo pipefail
+          if [ "${USED_RELEASE}" = "true" ]; then
+            npm run data:verify -- --dir public/data/v1 --no-exports
+          else
+            npm run data:verify -- --seed
+          fi
+
+      - name: Run tests
+        run: npm test
+
+      - name: Build site
+        env:
+          VITE_BASE: ${{ vars.VITE_BASE || '/pigioc/' }}
+        run: npm run build
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

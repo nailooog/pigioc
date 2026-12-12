@@ -1,0 +1,1 @@
+{"Event": {"uuid": "aaaaaaaa-1111-2222-3333-444444444444", "info": "Feed event one", "date": "2026-01-01", "Attribute": [{"type": "domain", "value": "feed-event.test-domain.top", "comment": "from feed"}]}}

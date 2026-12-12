@@ -1,0 +1,29 @@
+# Pig IOC source: Australian Cyber Security Centre — alerts (RSS)
+# Category: cert · Format: rss · Language: en
+# Redistribution: allowed · Enabled by default: no
+id: "acsc-advisories"
+name: "Australian Cyber Security Centre — alerts (RSS)"
+category: "cert"
+format: "rss"
+url: "https://www.cyber.gov.au/rss/alerts"
+homepage: "https://www.cyber.gov.au/"
+language: "en"
+enabled: false
+redistribute: true
+license:
+  name: "CC-BY-4.0"
+  url: "https://creativecommons.org/licenses/by/4.0/"
+attribution: "Australian Cyber Security Centre (ACSC), CC BY 4.0"
+tags:
+  - "advisory"
+  - "vulnerability"
+iocTypes:
+  - "cve"
+  - "ipv4"
+  - "domain"
+maxRecords: 1000
+options:
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "article, .article-body, .article-content, .entry-content, .content, .field--name-body, .field-item, main"
+notes: "Disabled: cyber.gov.au timed out from our test environment on every attempt (likely geo/egress filtering). Australian government content is CC BY 4.0; enable once reachable."

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Atom IOC feed</title>
+  <link href="https://example.org/"/>
+  <entry>
+    <title>Ransomware infrastructure 91.240.118.172</title>
+    <link rel="alternate" href="https://example.org/a/1"/>
+    <id>https://example.org/a/1</id>
+    <summary type="html">&lt;p&gt;domain: evil-atom.test-domain.top&lt;/p&gt;</summary>
+    <updated>2026-02-02T00:00:00Z</updated>
+  </entry>
+</feed>

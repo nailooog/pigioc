@@ -1,0 +1,26 @@
+# Pig IOC source: FireHOL blocklist — level 1 (netset)
+# Category: open-ioc · Format: txt · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "firehol-level1"
+name: "FireHOL blocklist — level 1 (netset)"
+category: "open-ioc"
+format: "txt"
+url: "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level1.netset"
+homepage: "https://iplists.firehol.org/"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — FireHOL aggregation of upstream blocklists (mixed upstream licences; no unified republication grant)"
+  url: "https://github.com/firehol/blocklist-ipsets"
+attribution: "FireHOL blocklist-ipsets project (iplists.firehol.org)"
+tags:
+  - "malware"
+  - "scanner"
+  - "botnet"
+iocTypes:
+  - "ipv4"
+  - "cidr"
+rateLimitMs: 2000
+maxRecords: 15000
+options: {}
+notes: "Aggregation of full IPs/networks (no sub-nets) from well-known malware/scanning feeds; mixed upstream licences, not republished."

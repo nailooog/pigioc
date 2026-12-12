@@ -1,0 +1,32 @@
+# Pig IOC source: The Hacker News
+# Category: research · Format: atom · Language: en
+# Redistribution: not allowed · Enabled by default: no
+id: "the-hacker-news"
+name: "The Hacker News"
+category: "research"
+format: "atom"
+url: "https://thehackernews.com/feeds/posts/default"
+homepage: "https://thehackernews.com/"
+language: "en"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — The Hacker News copyright; no republication grant"
+  url: "https://thehackernews.com/"
+attribution: "The Hacker News"
+tags:
+  - "malware"
+  - "vulnerability"
+  - "cve"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "cve"
+rateLimitMs: 3000
+maxRecords: 1000
+options:
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "article, .entry-content, .post-content, .article-content, .content, main"
+notes: "Disabled: the Blogger/Atom feed redirects to FeedBurner, which timed out from our CI environment (UND_ERR_CONNECT_TIMEOUT). Enable where FeedBurner is reachable."

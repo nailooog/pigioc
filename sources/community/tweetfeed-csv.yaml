@@ -1,0 +1,30 @@
+# Pig IOC source: TweetFeed — community IOCs (CSV)
+# Category: community · Format: csv · Language: en
+# Redistribution: allowed · Enabled by default: yes
+id: "tweetfeed-csv"
+name: "TweetFeed — community IOCs (CSV)"
+category: "community"
+format: "csv"
+url: "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv"
+homepage: "https://tweetfeed.live/"
+language: "en"
+redistribute: true
+license:
+  name: "CC0-1.0"
+  url: "https://creativecommons.org/publicdomain/zero/1.0/"
+attribution: "TweetFeed by 0xDanielLopez, CC0 1.0"
+tags:
+  - "community"
+  - "ioc"
+  - "aggregated"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "md5"
+  - "sha1"
+  - "sha256"
+rateLimitMs: 2000
+maxRecords: 5000
+options: {}
+notes: "Headerless CSV: timestamp, reporter, type, value, tags, source tweet URL; column inference picks the value column automatically."

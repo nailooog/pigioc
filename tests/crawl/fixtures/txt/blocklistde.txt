@@ -1,0 +1,6 @@
+# list of IPs reported for SSH brute force
+1.1.220.166
+1.116.125.33 ; ssh brute force
+1.117.204.155	# scanner
+# comments and blank lines are skipped
+

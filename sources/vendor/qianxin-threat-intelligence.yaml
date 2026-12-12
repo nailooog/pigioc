@@ -1,0 +1,32 @@
+# Pig IOC source: 奇安信威胁情报中心 — 博客 (QiAnXin TI blog)
+# Category: vendor · Format: html-list · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: no
+id: "qianxin-threat-intelligence"
+name: "奇安信威胁情报中心 — 博客 (QiAnXin TI blog)"
+category: "vendor"
+format: "html-list"
+url: "https://ti.qianxin.com/blog/"
+homepage: "https://ti.qianxin.com/"
+language: "zh-CN"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — 奇安信 (QiAnXin) copyright; no republication grant"
+  url: "https://ti.qianxin.com/"
+attribution: "奇安信威胁情报中心 (QiAnXin Threat Intelligence Center)"
+tags:
+  - "apt"
+  - "malware"
+  - "c2"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "sha256"
+maxRecords: 500
+options:
+  itemSelector: ".blog-list-item, .article-list li"
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "article, .content, .article-content"
+notes: "Disabled: ti.qianxin.com/blog is a Nuxt client-rendered SPA; the SSR shell contains no article links or content, so the list cannot be crawled without its private API."

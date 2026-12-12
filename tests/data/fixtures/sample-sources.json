@@ -1,0 +1,84 @@
+[
+  {
+    "id": "source-alpha",
+    "name": "Alpha IOC Feed",
+    "category": "open-ioc",
+    "format": "json",
+    "homepage": "https://alpha.example/",
+    "feedUrl": "https://alpha.example/feed.json",
+    "language": "en",
+    "redistribute": true,
+    "enabled": true,
+    "status": "ok",
+    "license": {
+      "name": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Alpha IOC Feed (CC0 1.0)",
+    "maxRecords": 1000
+  },
+  {
+    "id": "source-beta",
+    "name": "Beta CERT",
+    "category": "cert",
+    "format": "txt",
+    "homepage": "https://beta.example/",
+    "feedUrl": "https://beta.example/alerts.txt",
+    "language": "en",
+    "redistribute": true,
+    "enabled": true,
+    "status": "degraded",
+    "license": {
+      "name": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Beta CERT \u2014 CC BY 4.0"
+  },
+  {
+    "id": "source-gamma",
+    "name": "Gamma Government Catalog",
+    "category": "government",
+    "format": "json",
+    "homepage": "https://gamma.example/",
+    "feedUrl": "https://gamma.example/kev.json",
+    "language": "en",
+    "redistribute": true,
+    "enabled": true,
+    "status": "ok",
+    "license": {
+      "name": "Public domain",
+      "url": "https://gamma.example/terms"
+    },
+    "attribution": "Gamma Government work (public domain)"
+  },
+  {
+    "id": "source-private",
+    "name": "Private Community List",
+    "category": "community",
+    "format": "txt",
+    "homepage": "https://private.example/",
+    "feedUrl": "https://private.example/list.txt",
+    "redistribute": false,
+    "enabled": true,
+    "status": "ok",
+    "license": {
+      "name": "Copyright",
+      "url": "https://private.example/terms"
+    }
+  },
+  {
+    "id": "source-disabled",
+    "name": "Disabled Source",
+    "category": "vendor",
+    "format": "rss",
+    "redistribute": false,
+    "enabled": false,
+    "status": "disabled",
+    "license": {
+      "name": "Copyright",
+      "url": "https://disabled.example/terms"
+    }
+  }
+]

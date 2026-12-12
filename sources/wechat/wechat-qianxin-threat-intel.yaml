@@ -1,0 +1,31 @@
+# Pig IOC source: 奇安信威胁情报中心 (WeChat public account via bridge)
+# Category: wechat · Format: wechat-rss · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: no
+id: "wechat-qianxin-threat-intel"
+name: "奇安信威胁情报中心 (WeChat public account via bridge)"
+category: "wechat"
+format: "wechat-rss"
+url: "https://wechat2rss.xlab.app/feed/REPLACE_WITH_QIANXIN_FEED_ID.xml"
+homepage: "https://wechat2rss.xlab.app/"
+language: "zh-CN"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — WeChat article copyright; bridge operator terms apply"
+  url: "https://wechat2rss.xlab.app/"
+attribution: "奇安信威胁情报中心 (QiAnXin Threat Intelligence Center), delivered through a wechat2rss bridge"
+tags:
+  - "apt"
+  - "malware"
+  - "c2"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "sha256"
+maxRecords: 500
+options:
+  fetchArticles: true
+  maxArticles: 10
+  articleContentSelector: ".rich_media_content, #js_content, article"
+notes: "Disabled by default: operator-configured WeChat RSS-bridge source. Provide the account feed URL from your own bridge instance and confirm its terms before enabling."

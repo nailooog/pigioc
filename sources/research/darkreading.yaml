@@ -1,0 +1,31 @@
+# Pig IOC source: Dark Reading
+# Category: research · Format: rss · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "darkreading"
+name: "Dark Reading"
+category: "research"
+format: "rss"
+url: "https://www.darkreading.com/rss.xml"
+homepage: "https://www.darkreading.com/"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — Dark Reading / Informa copyright; no republication grant"
+  url: "https://www.darkreading.com/"
+attribution: "Dark Reading"
+tags:
+  - "malware"
+  - "vulnerability"
+  - "apt"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "cve"
+rateLimitMs: 3000
+maxRecords: 1000
+options:
+  fetchArticles: true
+  maxArticles: 3
+  articleContentSelector: "article, .entry-content, .post-content, .article-content, .content, main"
+notes: "Enterprise security news RSS; article pages often reject automated clients (HTTP 403), so only a few articles are attempted. Facts only, never republished."

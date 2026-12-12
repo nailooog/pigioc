@@ -1,0 +1,24 @@
+# Pig IOC source: Emerging Threats — compromised IPs
+# Category: open-ioc · Format: txt · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "et-compromised-ips"
+name: "Emerging Threats — compromised IPs"
+category: "open-ioc"
+format: "txt"
+url: "https://rules.emergingthreats.net/blockrules/compromised-ips.txt"
+homepage: "https://rules.emergingthreats.net/"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — Emerging Threats Open rules licence (non-commercial use)"
+  url: "https://rules.emergingthreats.net/"
+attribution: "Emerging Threats / Proofpoint open ruleset"
+tags:
+  - "malware"
+  - "botnet"
+iocTypes:
+  - "ipv4"
+rateLimitMs: 3000
+maxRecords: 5000
+options: {}
+notes: "Plain list of compromised hosts published as part of the ET Open ruleset; non-commercial use, not republished."

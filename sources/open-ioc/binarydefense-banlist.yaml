@@ -1,0 +1,25 @@
+# Pig IOC source: Binary Defense — Artillery banlist
+# Category: open-ioc · Format: txt · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "binarydefense-banlist"
+name: "Binary Defense — Artillery banlist"
+category: "open-ioc"
+format: "txt"
+url: "https://www.binarydefense.com/banlist.txt"
+homepage: "https://www.binarydefense.com/"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — Binary Defense ATIF/Banlist terms (public use; commercial resale prohibited)"
+  url: "https://www.binarydefense.com/"
+attribution: "Binary Defense Artillery Threat Intelligence Feed"
+tags:
+  - "scanner"
+  - "bruteforce"
+  - "malware"
+iocTypes:
+  - "ipv4"
+rateLimitMs: 3000
+maxRecords: 10000
+options: {}
+notes: "Public banlist of hosts observed attacking Binary Defense sensors; commercial resale prohibited, not republished."

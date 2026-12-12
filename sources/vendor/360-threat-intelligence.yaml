@@ -1,0 +1,31 @@
+# Pig IOC source: 360 威胁情报中心 (360 Threat Intelligence Center)
+# Category: vendor · Format: html-list · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: no
+id: "360-threat-intelligence"
+name: "360 威胁情报中心 (360 Threat Intelligence Center)"
+category: "vendor"
+format: "html-list"
+url: "https://ti.360.net/blog/"
+homepage: "https://ti.360.net/"
+language: "zh-CN"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — 360 Threat Intelligence Center copyright; no republication grant"
+  url: "https://ti.360.net/"
+attribution: "360 威胁情报中心"
+tags:
+  - "apt"
+  - "malware"
+  - "c2"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "sha256"
+maxRecords: 500
+options:
+  itemSelector: ".blog-list li, article"
+  fetchArticles: false
+  articleContentSelector: "article, .content"
+notes: "Disabled: ti.360.net serves an anti-bot JavaScript challenge instead of content to non-browser clients; collecting would require headless-browser automation, which is out of scope for cron crawling."

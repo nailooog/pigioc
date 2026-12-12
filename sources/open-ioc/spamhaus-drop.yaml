@@ -1,0 +1,25 @@
+# Pig IOC source: Spamhaus DROP — hijacked/leased netblocks
+# Category: open-ioc · Format: txt · Language: en
+# Redistribution: not allowed · Enabled by default: no
+id: "spamhaus-drop"
+name: "Spamhaus DROP — hijacked/leased netblocks"
+category: "open-ioc"
+format: "txt"
+url: "https://www.spamhaus.org/drop/drop.txt"
+homepage: "https://www.spamhaus.org/drop/"
+language: "en"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — Spamhaus DROP terms of use (redistribution prohibited)"
+  url: "https://www.spamhaus.org/drop/"
+attribution: "Spamhaus DROP list"
+tags:
+  - "spam"
+  - "botnet"
+  - "malware"
+iocTypes:
+  - "cidr"
+maxRecords: 5000
+options: {}
+notes: "Disabled: Spamhaus terms prohibit redistribution and require agreement for commercial use. Kept in the catalog for operators with a Spamhaus data licence; never published."

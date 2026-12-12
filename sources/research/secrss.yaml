@@ -1,0 +1,32 @@
+# Pig IOC source: 安全内参 (SecRSS)
+# Category: research · Format: html-list · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: yes
+id: "secrss"
+name: "安全内参 (SecRSS)"
+category: "research"
+format: "html-list"
+url: "https://www.secrss.com/"
+homepage: "https://www.secrss.com/"
+language: "zh-CN"
+redistribute: false
+license:
+  name: "Copyright — 安全内参 copyright; no republication grant"
+  url: "https://www.secrss.com/"
+attribution: "安全内参 (SecRSS)"
+tags:
+  - "apt"
+  - "vulnerability"
+  - "policy"
+iocTypes:
+  - "cve"
+  - "ipv4"
+  - "domain"
+  - "url"
+rateLimitMs: 4000
+maxRecords: 500
+options:
+  itemSelector: "a[href*=\"/articles/\"]"
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: ".article-content, .content, article, .article-detail"
+notes: "Chinese security think-tank media list; robots.txt allows crawling; facts only and not republished."

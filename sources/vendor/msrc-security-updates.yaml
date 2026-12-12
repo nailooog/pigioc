@@ -1,0 +1,32 @@
+# Pig IOC source: Microsoft MSRC — Security Update Guide API
+# Category: vendor · Format: api · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "msrc-security-updates"
+name: "Microsoft MSRC — Security Update Guide API"
+category: "vendor"
+format: "api"
+url: "https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability"
+homepage: "https://msrc.microsoft.com/update-guide"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — Microsoft API Terms of Use (no republication)"
+  url: "https://learn.microsoft.com/en-us/legal/microsoft-apis/terms-of-use"
+attribution: "Microsoft Security Response Center (MSRC) Security Update Guide"
+tags:
+  - "vulnerability"
+  - "cve"
+iocTypes:
+  - "cve"
+rateLimitMs: 5000
+timeoutMs: 60000
+maxRecords: 1000
+options:
+  itemsPath: "value"
+  fields:
+    value: "cveNumber"
+    context: "cveTitle"
+    firstSeen: "releaseDate"
+    category: "vulnType"
+    tags: "tag"
+notes: "Public MSRC Security Update Guide (OData) API; returns the latest 500 advisories per request. Microsoft API terms forbid republication, so this feeds local enrichment only."

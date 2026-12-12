@@ -1,0 +1,32 @@
+# Pig IOC source: CIRCL MISP OSINT feed
+# Category: community · Format: misp · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "circl-misp-osint"
+name: "CIRCL MISP OSINT feed"
+category: "community"
+format: "misp"
+url: "https://www.circl.lu/doc/misp/feed-osint/manifest.json"
+homepage: "https://www.circl.lu/doc/misp/feed-osint/"
+language: "en"
+redistribute: false
+license:
+  name: "CC-BY-SA-4.0 (CIRCL MISP OSINT feed; mixed upstream event licences)"
+  url: "https://creativecommons.org/licenses/by-sa/4.0/"
+attribution: "CIRCL (Computer Incident Response Center Luxembourg) MISP OSINT feed"
+tags:
+  - "misp"
+  - "threat-intelligence"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "md5"
+  - "sha1"
+  - "sha256"
+  - "cve"
+rateLimitMs: 5000
+timeoutMs: 120000
+retries: 2
+maxRecords: 2000
+options: {}
+notes: "MISP feed manifest (object map keyed by event UUID); the crawler fetches the most recent events only. ShareAlike upstream licences: used for enrichment, not republished."

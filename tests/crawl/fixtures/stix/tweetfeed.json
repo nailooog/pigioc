@@ -1,0 +1,41 @@
+{
+ "type": "bundle",
+ "id": "bundle--0000",
+ "objects": [
+  {
+   "type": "identity",
+   "id": "identity--1"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1",
+   "created": "2026-12-12T01:07:36.000Z",
+   "modified": "2026-12-12T01:07:36.000Z",
+   "name": "antiaginbsgbank.com",
+   "description": "IOC reported by @x on Twitter/X.",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[domain-name:value = 'antiaginbsgbank.com']",
+   "pattern_type": "stix"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2",
+   "created": "2026-12-12T01:00:00.000Z",
+   "name": "sha256 sample",
+   "pattern": "[file:hashes.'SHA-256' = 'fa374b64a6b99e2c4addf32811e54d4e3eacf5e51c9d7661dbc2e0537185fbf6']",
+   "pattern_type": "stix"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3",
+   "name": "c2",
+   "pattern": "[ipv4-addr:value = '45.155.205.233'] AND [url:value = 'http://evil.test-domain.top/gate']",
+   "pattern_type": "stix"
+  }
+ ]
+}

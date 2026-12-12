@@ -1,0 +1,27 @@
+# Pig IOC source: JVN (Japan Vulnerability Notes) — RSS
+# Category: cert · Format: rss · Language: ja
+# Redistribution: not allowed · Enabled by default: yes
+id: "jvn-jp"
+name: "JVN (Japan Vulnerability Notes) — RSS"
+category: "cert"
+format: "rss"
+url: "https://jvn.jp/rss/jvn.rdf"
+homepage: "https://jvn.jp/"
+language: "ja"
+redistribute: false
+license:
+  name: "Copyright — JVN terms of use (no republication grant)"
+  url: "https://jvn.jp/en/term/index.html"
+attribution: "JVN (Japan Vulnerability Notes), IPA / JPCERT/CC"
+tags:
+  - "vulnerability"
+  - "cve"
+iocTypes:
+  - "cve"
+rateLimitMs: 3000
+maxRecords: 1000
+options:
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "article, .article-body, .article-content, .entry-content, .content, .field--name-body, .field-item, main"
+notes: "Japanese vulnerability notes feed; vulnerability/CVE context, copyright-protected."

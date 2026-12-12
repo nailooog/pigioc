@@ -1,0 +1,35 @@
+# Pig IOC source: CNCERT/CC — 漏洞公告 (vulnerability notices)
+# Category: cert · Format: html-list · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: yes
+id: "cncert-vuln-notices"
+name: "CNCERT/CC — 漏洞公告 (vulnerability notices)"
+category: "cert"
+format: "html-list"
+url: "https://www.cert.org.cn/portal/yjtb/ldtb/A001001001index_1.htm"
+homepage: "https://www.cert.org.cn/"
+language: "zh-CN"
+redistribute: false
+license:
+  name: "Copyright — 国家互联网应急中心 (CNCERT/CC) copyright; factual extraction only"
+  url: "https://www.cert.org.cn/"
+attribution: "国家互联网应急中心 CNCERT/CC"
+tags:
+  - "advisory"
+  - "vulnerability"
+  - "exploit"
+iocTypes:
+  - "cve"
+  - "ipv4"
+  - "domain"
+  - "url"
+rateLimitMs: 4000
+maxRecords: 500
+options:
+  itemSelector: ".item"
+  linkSelector: "a[href]"
+  titleSelector: "a"
+  dateSelector: ".time"
+  fetchArticles: true
+  maxArticles: 3
+  articleContentSelector: "#BodyLabel, .detail, .text_content, .TRS_Editor, .content, article"
+notes: "CNCERT vulnerability announcement list (UTF-8). Copyrighted government notices: only facts (IOC/CVE, title, ≤300 char context) are stored and nothing is republished."

@@ -1,0 +1,75 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.yarn/
+
+# Build output
+dist/
+dist-cli/
+build/
+out/
+*.tsbuildinfo
+coverage/
+.vite/
+
+# Environment and secrets — never commit credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+.netrc
+.npmrc.local
+
+# Internal planning, agent scratchpads, development notes (kept out of GitHub)
+.planning/
+.agents/
+.dsh/
+.scratch/
+*.plan.md
+*.notes.md
+*.local.md
+tasks/
+handoffs/
+
+# Crawler raw data / caches — raw feed payloads are never committed
+.crawl-cache/
+.crawl-output/
+.geo-cache/
+geo-db/
+*.mmdb
+*.mmdb.gz
+*.ndjson
+raw-feed/
+data-raw/
+run.json
+.export-output/
+ioc-data*.tar.gz
+*.sha256
+release/
+.gate/
+/manifest.json
+
+# Local tooling and sandbox artifacts
+.tmp/
+.cache/
+.chrome-profile/
+playwright-report/
+test-results/
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo

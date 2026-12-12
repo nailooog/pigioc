@@ -1,0 +1,7 @@
+################################################################
+# abuse.ch SSLBL SSL Certificate Blacklist (SHA1 Fingerprints) #
+# Terms Of Use: https://sslbl.abuse.ch/blacklist/              #
+################################################################
+# Listingdate,SHA1,Listingreason
+2026-12-02 10:33:06,5ba3d1f5d2f6d8bc9c30d8d57f0e6f1a2b3c4d5e,Malware C2
+2026-12-02 10:32:02,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,Malware C2

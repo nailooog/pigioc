@@ -1,0 +1,35 @@
+# Pig IOC source: abuse.ch URLhaus — recent malware distribution URLs
+# Category: open-ioc · Format: csv · Language: en
+# Redistribution: not allowed by current terms · Enabled by default: no
+id: "abusech-urlhaus-recent"
+name: "abuse.ch URLhaus — recent malware distribution URLs"
+category: "open-ioc"
+format: "csv"
+url: "https://urlhaus-api.abuse.ch/v2/files/exports/${ABUSECH_AUTH_KEY}/recent.csv"
+homepage: "https://urlhaus.abuse.ch/"
+language: "en"
+redistribute: false
+enabled: false
+license:
+  name: "abuse.ch Terms of Use / Fair Use Policy"
+  url: "https://abuse.ch/terms-of-use/"
+attribution: "abuse.ch — URLhaus; current Terms of Use grant CC0 only to Feodo Tracker, SSL Blacklist and YARAify"
+tags:
+  - "malware-distribution"
+  - "malware"
+iocTypes:
+  - "url"
+  - "domain"
+  - "ipv4"
+rateLimitMs: 10000
+timeoutMs: 60000
+maxRecords: 20000
+options:
+  columns:
+    value: "url"
+    category: "threat"
+    tags: "tags"
+    firstSeen: "dateadded"
+    lastSeen: "last_online"
+    context: "url_status"
+notes: "Disabled pending an explicit redistribution grant: current abuse.ch ToU restrict copying/derivatives and require a paid Spamhaus subscription for commercial use. Requires the free abuse.ch Auth-Key (ABUSECH_AUTH_KEY); since 2026-10-21 file exports use the /v2/files/exports/<key>/ URL form. Source is skipped when the credential is not configured."

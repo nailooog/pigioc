@@ -1,0 +1,24 @@
+# Pig IOC source: IPsum — aggregated malicious IP list
+# Category: community · Format: txt · Language: en
+# Redistribution: allowed · Enabled by default: yes
+id: "ipsum-aggregator"
+name: "IPsum — aggregated malicious IP list"
+category: "community"
+format: "txt"
+url: "https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt"
+homepage: "https://github.com/stamparm/ipsum"
+language: "en"
+redistribute: true
+license:
+  name: "Unlicense"
+  url: "https://unlicense.org/"
+attribution: "IPsum (stamparm), released under the Unlicense"
+tags:
+  - "suspicious"
+  - "aggregated"
+iocTypes:
+  - "ipv4"
+rateLimitMs: 2000
+maxRecords: 20000
+options: {}
+notes: "Daily aggregation of 30+ public blocklists; each line is \"IP<TAB>occurrence-count\", the count is kept as tag context. Unlicense permits republication."

@@ -1,0 +1,31 @@
+# Pig IOC source: 阿里云开发者社区 — 安全 (Aliyun security community)
+# Category: vendor · Format: html-list · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: yes
+id: "aliyun-security-community"
+name: "阿里云开发者社区 — 安全 (Aliyun security community)"
+category: "vendor"
+format: "html-list"
+url: "https://developer.aliyun.com/group/security"
+homepage: "https://developer.aliyun.com/group/security"
+language: "zh-CN"
+redistribute: false
+license:
+  name: "Copyright — Alibaba Cloud developer community copyright; no republication grant"
+  url: "https://developer.aliyun.com/"
+attribution: "阿里云开发者社区 (Alibaba Cloud Developer Community)"
+tags:
+  - "vulnerability"
+  - "exploit"
+  - "malware"
+iocTypes:
+  - "cve"
+  - "ipv4"
+  - "domain"
+rateLimitMs: 4000
+maxRecords: 500
+options:
+  itemSelector: "a[href*=\"/article/\"]"
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "#article-content, .article-content, .content, article"
+notes: "Chinese cloud-vendor developer community security section; titles often carry CVEs, facts only."

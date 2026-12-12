@@ -1,0 +1,33 @@
+# Pig IOC source: 安全客 (AnQuanKe)
+# Category: research · Format: html-list · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: yes
+id: "anquanke"
+name: "安全客 (AnQuanKe)"
+category: "research"
+format: "html-list"
+url: "https://www.anquanke.com/"
+homepage: "https://www.anquanke.com/"
+language: "zh-CN"
+redistribute: false
+license:
+  name: "Copyright — 安全客 (360) copyright; no republication grant"
+  url: "https://www.anquanke.com/"
+attribution: "安全客 AnQuanKe"
+tags:
+  - "malware"
+  - "vulnerability"
+  - "exploit"
+iocTypes:
+  - "cve"
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "sha256"
+rateLimitMs: 4000
+maxRecords: 500
+options:
+  itemSelector: "a[href*=\"/post/id/\"]"
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "#article-content, .article-content, .content, article"
+notes: "Chinese security media list (robots.txt allows crawling); facts only and not republished."

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rdf:RDF xmlns="http://purl.org/rss/1.0/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel rdf:about="https://example.jp/rss">
+    <title>JPCERT example feed</title>
+    <link>https://example.jp/</link>
+  </channel>
+  <item rdf:about="https://example.jp/at/1">
+    <title>Malware analysis: 203.0.113.9 is not public (filtered)</title>
+    <link>https://example.jp/at/1</link>
+    <description>IOC: bad-jp.test-domain.top and 8.8.4.4</description>
+    <dc:date>2026-03-03T00:00:00Z</dc:date>
+  </item>
+</rdf:RDF>

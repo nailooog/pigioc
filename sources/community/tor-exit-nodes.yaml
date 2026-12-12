@@ -1,0 +1,24 @@
+# Pig IOC source: Tor exit nodes (SecOps-Institute hourly list)
+# Category: community · Format: txt · Language: en
+# Redistribution: allowed · Enabled by default: yes
+id: "tor-exit-nodes"
+name: "Tor exit nodes (SecOps-Institute hourly list)"
+category: "community"
+format: "txt"
+url: "https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst"
+homepage: "https://github.com/SecOps-Institute/Tor-IP-Addresses"
+language: "en"
+redistribute: true
+license:
+  name: "MIT"
+  url: "https://opensource.org/license/mit"
+attribution: "SecOps-Institute Tor-IP-Addresses (MIT); relay data from the Tor network via dan.me.uk / Tor Project"
+tags:
+  - "tor"
+iocTypes:
+  - "ipv4"
+  - "ipv6"
+rateLimitMs: 2000
+maxRecords: 5000
+options: {}
+notes: "Hourly-updated Tor exit-node IP list (MIT repository). The official check.torproject.org/torbulkexitlist endpoint was unreachable from our environment; this mirror uses it as fallback."

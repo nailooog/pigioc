@@ -1,0 +1,24 @@
+# Pig IOC source: SANS ISC — suspicious domains feed (legacy URL)
+# Category: open-ioc · Format: txt · Language: en
+# Redistribution: not allowed · Enabled by default: no
+id: "sans-isc-suspicious-domains"
+name: "SANS ISC — suspicious domains feed (legacy URL)"
+category: "open-ioc"
+format: "txt"
+url: "https://isc.sans.edu/feeds/suspiciousdomains_High.txt"
+homepage: "https://isc.sans.edu/"
+language: "en"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — SANS ISC data usage terms"
+  url: "https://isc.sans.edu/"
+attribution: "SANS Internet Storm Center"
+tags:
+  - "suspicious"
+  - "malware"
+iocTypes:
+  - "domain"
+maxRecords: 2000
+options: {}
+notes: "Known-dead URL: /feeds/suspiciousdomains_High.txt now returns HTTP 404. Kept disabled as documentation of a retired endpoint; the ISC diary RSS source is enabled instead."

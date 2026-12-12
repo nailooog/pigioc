@@ -1,0 +1,31 @@
+# Pig IOC source: Krebs on Security
+# Category: research · Format: rss · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "krebs-on-security"
+name: "Krebs on Security"
+category: "research"
+format: "rss"
+url: "https://krebsonsecurity.com/feed/"
+homepage: "https://krebsonsecurity.com/"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — Krebs on Security copyright; no republication grant"
+  url: "https://krebsonsecurity.com/"
+attribution: "Krebs on Security (Brian Krebs)"
+tags:
+  - "cybercrime"
+  - "malware"
+  - "ransomware"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "sha256"
+rateLimitMs: 3000
+maxRecords: 1000
+options:
+  fetchArticles: true
+  maxArticles: 5
+  articleContentSelector: "article, .entry-content, .post-content, .article-content, .content, main"
+notes: "Investigative security reporting RSS; occasionally includes attacker infrastructure, facts only."

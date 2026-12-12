@@ -1,0 +1,25 @@
+# Pig IOC source: blocklist.de — all attacking IPs
+# Category: open-ioc · Format: txt · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "blocklistde-all"
+name: "blocklist.de — all attacking IPs"
+category: "open-ioc"
+format: "txt"
+url: "https://lists.blocklist.de/lists/all.txt"
+homepage: "https://www.blocklist.de/en/index.html"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — blocklist.de terms (free for non-commercial use; no republication grant)"
+  url: "https://www.blocklist.de/en/index.html"
+attribution: "blocklist.de community report feed"
+tags:
+  - "bruteforce"
+  - "scanner"
+  - "suspicious"
+iocTypes:
+  - "ipv4"
+rateLimitMs: 3000
+maxRecords: 20000
+options: {}
+notes: "Aggregated IPs reported for SSH/FTP/mail/HTTP brute force and scanning; non-commercial use only, indicators are not republished."

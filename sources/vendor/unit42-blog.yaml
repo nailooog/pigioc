@@ -1,0 +1,33 @@
+# Pig IOC source: Palo Alto Networks Unit 42 — threat research
+# Category: vendor · Format: rss · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "unit42-blog"
+name: "Palo Alto Networks Unit 42 — threat research"
+category: "vendor"
+format: "rss"
+url: "https://unit42.paloaltonetworks.com/feed/"
+homepage: "https://unit42.paloaltonetworks.com/"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — Palo Alto Networks Unit 42 copyright; no republication grant"
+  url: "https://unit42.paloaltonetworks.com/"
+attribution: "Palo Alto Networks Unit 42"
+tags:
+  - "apt"
+  - "malware"
+  - "c2"
+  - "ransomware"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "sha256"
+  - "cve"
+rateLimitMs: 3000
+maxRecords: 2000
+options:
+  fetchArticles: true
+  maxArticles: 8
+  articleContentSelector: "article, .entry-content, .post-content, .content, main"
+notes: "Unit 42 research blog RSS; IOC-rich articles, facts only and not republished."

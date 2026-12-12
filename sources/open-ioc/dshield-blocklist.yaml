@@ -1,0 +1,31 @@
+# Pig IOC source: SANS ISC DShield — top offending /24 networks
+# Category: open-ioc · Format: csv · Language: en
+# Redistribution: not allowed · Enabled by default: no
+id: "dshield-blocklist"
+name: "SANS ISC DShield — top offending /24 networks"
+category: "open-ioc"
+format: "csv"
+url: "https://feeds.dshield.org/block.txt"
+homepage: "https://isc.sans.edu/"
+language: "en"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — SANS ISC / DShield data usage terms"
+  url: "https://isc.sans.edu/"
+attribution: "SANS Internet Storm Center DShield"
+tags:
+  - "scanner"
+  - "bruteforce"
+  - "suspicious"
+iocTypes:
+  - "cidr"
+maxRecords: 2000
+options:
+  delimiter: "\t"
+  skipLines: 3
+  columns:
+    value: 0
+    firstSeen: 4
+    context: 3
+notes: "Disabled: feeds.dshield.org returns HTTP 403 to our automated client from this environment (anti-bot block). Format is a commented tab-separated block list; enable only where access is allowed."

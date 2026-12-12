@@ -1,0 +1,4 @@
+hxxps://malware[.]test-domain[.]org/payload.exe
+evil-domain[.]top
+185[.]220[.]101[.]5
+CVE-2024-3400

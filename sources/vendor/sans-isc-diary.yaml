@@ -1,0 +1,29 @@
+# Pig IOC source: SANS Internet Storm Center — diaries
+# Category: vendor · Format: rss · Language: en
+# Redistribution: not allowed · Enabled by default: yes
+id: "sans-isc-diary"
+name: "SANS Internet Storm Center — diaries"
+category: "vendor"
+format: "rss"
+url: "https://isc.sans.edu/rssfeed.xml"
+homepage: "https://isc.sans.edu/"
+language: "en"
+redistribute: false
+license:
+  name: "Copyright — SANS ISC copyright/data usage terms"
+  url: "https://isc.sans.edu/"
+attribution: "SANS Internet Storm Center"
+tags:
+  - "malware"
+  - "scanner"
+  - "phishing"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "sha256"
+rateLimitMs: 3000
+maxRecords: 2000
+options:
+  fetchArticles: false
+notes: "SANS ISC handler diaries RSS. Article fetching is disabled: diary pages redirect automated clients to a CAPTCHA, so only the RSS summaries (which frequently contain IOCs) are parsed."

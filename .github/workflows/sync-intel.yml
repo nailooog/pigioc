@@ -1,0 +1,210 @@
+name: Sync Intel
+
+# Six-hourly refresh of the Pig IOC dataset.
+#
+# Pipeline:
+#   crawl (redistribution-aware source catalog) -> source-health gate
+#     -> DB-IP Lite geo update -> build + validate + classify + score
+#     -> strict data:verify -> regression gate vs previous release
+#     -> publish `ioc-data` release asset (tar of data/v1 + exports) and artifact
+#
+# Raw feed bodies and caches stay in GitHub Actions caches, never in git.
+# Credentials are optional; sources whose credentials are missing are skipped.
+
+on:
+  schedule:
+    # Every 6 hours at :17 UTC.
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      sources:
+        description: 'Comma-separated source ids to crawl (empty = full catalog)'
+        required: false
+        default: ''
+      limit:
+        description: 'Per-source record limit for a smoke run (empty = source defaults)'
+        required: false
+        default: ''
+      full:
+        description: 'Bypass the HTTP conditional-GET cache'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: sync-intel
+  cancel-in-progress: false
+
+env:
+  NODE_VERSION: '22'
+
+jobs:
+  sync:
+    name: Crawl, build and publish the IOC dataset
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Restore crawler HTTP cache
+        uses: actions/cache@v4
+        with:
+          path: .crawl-cache
+          key: crawl-cache-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            crawl-cache-${{ runner.os }}-
+
+      - name: Restore geo database cache
+        uses: actions/cache@v4
+        with:
+          path: .geo-cache
+          key: geo-cache-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            geo-cache-${{ runner.os }}-
+
+      - name: Crawl sources
+        env:
+          ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
+          OTX_API_KEY: ${{ secrets.OTX_API_KEY }}
+          PHISHTANK_API_KEY: ${{ secrets.PHISHTANK_API_KEY }}
+        run: |
+          set -uo pipefail
+          ARGS="--log-level info"
+          SOURCES='${{ github.event.inputs.sources }}'
+          LIMIT='${{ github.event.inputs.limit }}'
+          FULL='${{ github.event.inputs.full }}'
+          if [ -n "$SOURCES" ]; then ARGS="$ARGS --source \"$SOURCES\""; fi
+          if [ -n "$LIMIT" ]; then ARGS="$ARGS --limit \"$LIMIT\""; fi
+          if [ "$FULL" = "true" ]; then ARGS="$ARGS --no-cache"; fi
+          CRAWL_STATUS=0
+          eval "npm run crawl -- $ARGS" | tee crawl.log || CRAWL_STATUS=$?
+          node --input-type=module - <<'NODE' >> "$GITHUB_STEP_SUMMARY"
+          import fs from 'node:fs'
+          const run = JSON.parse(fs.readFileSync('.crawl-output/run.json', 'utf8'))
+          console.log('## Crawl health')
+          console.log('')
+          console.log('| source | status | records | error |')
+          console.log('| --- | --- | ---: | --- |')
+          for (const source of run.sources) {
+            console.log(`| ${source.id} | ${source.status} | ${source.records} | ${(source.error ?? '').replace(/\|/g, '\\|')} |`)
+          }
+          console.log('')
+          console.log(`Totals: **${run.totals.records}** records, ` +
+            `${run.totals.sourcesOk} ok, ${run.totals.sourcesDegraded} degraded, ${run.totals.sourcesFailed} failed.`)
+          NODE
+          exit "$CRAWL_STATUS"
+
+      - name: Source health gate
+        run: |
+          node scripts/crawl/gate-sources.mjs \
+            --dir .crawl-output \
+            --max-failures 5 \
+            --max-failure-ratio 0.2 \
+            --max-redistribute-failures 2 \
+            --max-degraded-ratio 0.5 \
+            --min-records 50
+
+      - name: Update DB-IP Lite geo databases
+        run: npm run geo:update
+
+      - name: Build dataset and release exports
+        run: |
+          set -uo pipefail
+          BUILD_STATUS=0
+          npm run data:build -- --require-geo --log-level info | tee build.log || BUILD_STATUS=$?
+          node --input-type=module - <<'NODE' >> "$GITHUB_STEP_SUMMARY"
+          import fs from 'node:fs'
+          const meta = JSON.parse(fs.readFileSync('public/data/v1/meta.json', 'utf8'))
+          console.log('## Dataset build')
+          console.log('')
+          console.log(`- build: \`${meta.buildId}\` (${meta.generatedAt})`)
+          console.log(`- indicators: **${meta.counts.indicators}** (${meta.counts.active} active)`)
+          console.log(`- sources: **${meta.counts.sources}**, countries: **${Object.keys(meta.counts.byCountry).length}**`)
+          console.log(`- geo: ${meta.geo.provider} ${meta.geo.license} — ${meta.geo.attribution}`)
+          console.log(`- types: ${Object.entries(meta.counts.byType).map(([type, count]) => `${type}:${count}`).join(', ')}`)
+          if (meta.stats?.redistribution?.sources?.length) {
+            console.log(`- redistribution-excluded sources: ${meta.stats.redistribution.sources.join(', ')}`)
+          }
+          if (meta.stats?.caps?.truncated) {
+            console.log(`- NOTE: global cap reached (${meta.stats.caps.maxIndicators})`)
+          }
+          NODE
+          exit "$BUILD_STATUS"
+
+      - name: Verify dataset strictly
+        run: npm run data:verify
+
+      - name: Regression gate against previous release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p .gate
+          if gh release view ioc-data >/dev/null 2>&1 \
+            && gh release download ioc-data --pattern manifest.json --dir .gate --clobber 2>/dev/null; then
+            echo "Comparing against previously published release manifest."
+            node scripts/data/gate.mjs \
+              --current public/data/v1/meta.json \
+              --previous .gate/manifest.json \
+              --max-drop 0.2 \
+              --log-level info | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::no previous ioc-data release manifest; running gate without a baseline."
+            node scripts/data/gate.mjs --current public/data/v1/meta.json --log-level info | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Package release asset
+        run: |
+          set -euo pipefail
+          rm -rf release ioc-data.tar.gz
+          mkdir -p release/data release/exports
+          cp -R public/data/v1 release/data/v1
+          cp -R .export-output/. release/exports/
+          cp .export-output/manifest.json manifest.json
+          tar -czf ioc-data.tar.gz -C release data exports
+          sha256sum ioc-data.tar.gz > ioc-data.tar.gz.sha256
+          ls -lh ioc-data.tar.gz
+          echo "Release asset sha256: \`$(cat ioc-data.tar.gz.sha256)\`" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish data release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          DATE="$(date -u +%Y-%m-%dT%H:%MZ)"
+          NOTES="Pig IOC dataset refreshed at ${DATE} (build $(node -p "require('./public/data/v1/meta.json').buildId")).
+          Assets: ioc-data.tar.gz (data/v1 + exports), ioc-data.tar.gz.sha256 and manifest.json (counts, checksums, licences).
+          Geo: IP Geolocation by DB-IP (https://db-ip.com), CC BY 4.0."
+          if gh release view ioc-data >/dev/null 2>&1; then
+            gh release upload ioc-data \
+              ioc-data.tar.gz ioc-data.tar.gz.sha256 manifest.json --clobber
+            gh release edit ioc-data --title "Pig IOC data" --notes "$NOTES"
+          else
+            gh release create ioc-data \
+              ioc-data.tar.gz ioc-data.tar.gz.sha256 manifest.json \
+              --title "Pig IOC data" --notes "$NOTES" --target "$GITHUB_SHA"
+          fi
+
+      - name: Upload workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ioc-data-${{ github.run_number }}
+          path: |
+            ioc-data.tar.gz
+            ioc-data.tar.gz.sha256
+            manifest.json
+          retention-days: 14

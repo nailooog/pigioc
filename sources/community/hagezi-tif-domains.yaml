@@ -1,0 +1,27 @@
+# Pig IOC source: HaGeZi — Threat Intelligence Feed (domains)
+# Category: community · Format: txt · Language: en
+# Redistribution: not allowed · Enabled by default: no
+id: "hagezi-tif-domains"
+name: "HaGeZi — Threat Intelligence Feed (domains)"
+category: "community"
+format: "txt"
+url: "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/tif-onlydomains.txt"
+homepage: "https://github.com/hagezi/dns-blocklists"
+language: "en"
+enabled: false
+redistribute: false
+license:
+  name: "GPL-3.0"
+  url: "https://www.gnu.org/licenses/gpl-3.0.html"
+attribution: "HaGeZi DNS Blocklists (GPL-3.0)"
+tags:
+  - "malware"
+  - "phishing"
+  - "scam"
+iocTypes:
+  - "domain"
+rateLimitMs: 3000
+timeoutMs: 60000
+maxRecords: 20000
+options: {}
+notes: "Disabled by default: the feed is ~14 MB and jsDelivr throttling made it exceed the 180 s source budget from CI. GPL-3.0 data also has copyleft implications, so it is enrichment-only. Enable for operators with bandwidth."

@@ -1,0 +1,31 @@
+# Pig IOC source: Security WeChat accounts via self-hosted RSSHub bridge
+# Category: wechat · Format: wechat-rss · Language: zh-CN
+# Redistribution: not allowed · Enabled by default: no
+id: "wechat-rsshub-security-accounts"
+name: "Security WeChat accounts via self-hosted RSSHub bridge"
+category: "wechat"
+format: "wechat-rss"
+url: "https://rsshub.example.com/wechat/REPLACE_WITH_ACCOUNT"
+homepage: "https://docs.rsshub.app/"
+language: "zh-CN"
+enabled: false
+redistribute: false
+license:
+  name: "Copyright — WeChat article copyright; self-hosted RSSHub instance terms apply"
+  url: "https://docs.rsshub.app/"
+attribution: "Selected Chinese security WeChat official accounts, delivered through a self-hosted RSSHub instance"
+tags:
+  - "advisory"
+  - "vulnerability"
+  - "malware"
+iocTypes:
+  - "ipv4"
+  - "domain"
+  - "url"
+  - "cve"
+maxRecords: 500
+options:
+  fetchArticles: true
+  maxArticles: 10
+  articleContentSelector: ".rich_media_content, #js_content, article"
+notes: "Disabled by default: template for a self-hosted RSSHub WeChat route (replace host/account). Never point the catalog at mp.weixin.qq.com directly."

@@ -130,7 +130,7 @@ Useful `meta.json` fields for clients:
 | `feedPageSize` | 250 |
 | `sources` / `sources.json` | source catalog with licence/attribution/redistribution/health |
 | `geo` | geo database provenance: provider, CC BY 4.0 licence, attribution, updated timestamp |
-| `license` | aggregated-dataset licence summary (per-source licences apply) |
+| `license` | aggregated-dataset licence summary (per-source licences apply, including CC BY-SA share-alike sources and the curated overlay) |
 | `attribution` | required attribution lines (geo first, then source attributions) |
 | `dumps` | release asset names/sizes/SHA-256 for the full exports |
 | `stats` | build provenance: observation/dropped counts, drop reasons, redistribution exclusions, quality gate and cap statistics, geo coverage |

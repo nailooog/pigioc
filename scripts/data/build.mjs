@@ -78,7 +78,7 @@ export const SEED_NOW = '2026-12-12T00:00:00.000Z'
 
 /** Publication licence summary for the aggregated dataset. */
 export const DATASET_LICENSE = {
-  name: 'Per-source open licences (CC0-1.0, CC-BY-4.0, public domain); see sources.json',
+  name: 'Per-source open licences (CC0-1.0, CC-BY-4.0/SA-4.0, MIT, public domain); see sources.json',
   url: 'https://github.com/nailooog/pigioc/blob/main/docs/DATA-MODEL.md#licensing',
 }
 
@@ -98,7 +98,7 @@ export const BUILD_DEFAULTS = {
   minQuality: 12,
   minConfidence: 5,
   maxRelated: 8,
-  sizeBudgetBytes: 400 * 1024 * 1024,
+  sizeBudgetBytes: 900 * 1024 * 1024,
   seedMaxIndicators: 3_000,
 }
 
@@ -316,6 +316,8 @@ function buildSourceRef(source) {
 /* -------------------------------------------------------------- artifacts */
 
 function indicatorPriority(a, b) {
+  // Curated/high-priority sources survive the global publication cap.
+  if (a.priority !== b.priority) return a.priority ? -1 : 1
   if (a.quality !== b.quality) return b.quality - a.quality
   if (a.confidence !== b.confidence) return b.confidence - a.confidence
   const lastA = a.lastSeen ?? ''
@@ -698,6 +700,9 @@ export async function buildDataset(options = {}) {
   stats.geo.resolvedDomains = geoStats.domainsGeolocated
 
   /* ---- classify + score -------------------------------------------- */
+  const prioritySourceIds = new Set(
+    sourcesCatalog.filter((source) => source.priority === true).map((source) => source.id),
+  )
   /** @type {object[]} */
   const candidates = []
   for (const entry of merged) {
@@ -745,6 +750,7 @@ export async function buildDataset(options = {}) {
     }
     if (entry.geo) indicator.geo = entry.geo
     if (entry.asn) indicator.asn = entry.asn
+    if (entry.sources.some((source) => prioritySourceIds.has(source.id))) indicator.priority = true
     if (entry.allowlisted) {
       indicator.tags = [...new Set([...indicator.tags, 'allowlist-conflict'])].sort()
       stats.scoring.allowlistConflicts += 1

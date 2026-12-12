@@ -1,0 +1,27 @@
+# Pig IOC source: KADhosts — Polish anti-scam/malware hosts filter
+# Category: community · Format: hosts · Language: pl
+# Redistribution: allowed (CC BY-SA 4.0) · Enabled by default: yes
+id: "kadhosts"
+name: "KADhosts — anti-scam and malware hosts filter"
+category: "community"
+format: "hosts"
+url: "https://cdn.jsdelivr.net/gh/PolishFiltersTeam/KADhosts@master/KADhosts.txt"
+homepage: "https://github.com/PolishFiltersTeam/KADhosts"
+language: "pl"
+redistribute: true
+license:
+  name: "CC-BY-SA-4.0"
+  url: "https://creativecommons.org/licenses/by-sa/4.0/"
+attribution: "KADhosts by azet12 and Filters Heroes, CC BY-SA 4.0"
+tags:
+  - "phishing"
+  - "scam"
+  - "malware"
+iocTypes:
+  - "domain"
+rateLimitMs: 2000
+timeoutMs: 60000
+retries: 2
+maxRecords: 52000
+options: {}
+notes: "Hosts-format community filter covering scam, phishing and malware domains (Polish/global), based on CERT Polska and other public feeds. CC BY-SA 4.0: published records remain under that licence with attribution and share-alike obligations documented in docs/SOURCES.md."

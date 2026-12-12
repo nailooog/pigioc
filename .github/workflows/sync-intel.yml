@@ -118,6 +118,9 @@ jobs:
             --max-degraded-ratio 0.5 \
             --min-records 50
 
+      - name: Apply curated research overlay
+        run: npm run data:curated
+
       - name: Update DB-IP Lite geo databases
         run: npm run geo:update
 
@@ -125,7 +128,7 @@ jobs:
         run: |
           set -uo pipefail
           BUILD_STATUS=0
-          npm run data:build -- --require-geo --log-level info | tee build.log || BUILD_STATUS=$?
+          npm run data:build -- --require-geo --include-expired --max-indicators 220000 --per-source-max 250000 --log-level info | tee build.log || BUILD_STATUS=$?
           node --input-type=module - <<'NODE' >> "$GITHUB_STEP_SUMMARY"
           import fs from 'node:fs'
           const meta = JSON.parse(fs.readFileSync('public/data/v1/meta.json', 'utf8'))

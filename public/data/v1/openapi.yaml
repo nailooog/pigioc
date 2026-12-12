@@ -26,7 +26,7 @@ info:
     Data licenses are per source (see `sources.json`); geo data is DB-IP Lite
     under CC BY 4.0.
   license:
-    name: Per-source open licences (CC0-1.0, CC-BY-4.0, public domain); see sources.json
+    name: Per-source open licences (CC0-1.0, CC-BY-4.0/SA-4.0, MIT, public domain); see sources.json
     url: https://github.com/nailooog/pigioc/blob/main/docs/DATA-MODEL.md#licensing
   contact:
     name: Pig IOC

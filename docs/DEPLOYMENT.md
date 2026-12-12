@@ -96,8 +96,9 @@ limit for smoke runs), `full` (bypass the HTTP cache). Steps:
 2. `npm run crawl` then `node scripts/crawl/gate-sources.mjs` (the source-health
    gate blocks mass failures, redistributable-source loss and empty crawls;
    per-source health table written to the job summary),
-3. `npm run geo:update` (DB-IP current month, previous-month fallback),
-4. `npm run data:build -- --require-geo`,
+3. `npm run data:curated` (merge the cited historical overlay), then
+   `npm run geo:update` (DB-IP current month, previous-month fallback),
+4. `npm run data:build -- --require-geo --include-expired --max-indicators 220000 --per-source-max 250000`,
 5. `npm run data:verify`,
 6. regression gate vs the previous release `manifest.json`
    (`>20 % count drop`, disappeared types, redistribution/licence/attribution
@@ -168,5 +169,5 @@ does) to avoid re-downloading ~60 MiB per run.
   the deploy falls back to the committed seed (site stays up, data frozen);
   Node version is pinned to 22 in all workflows.
 * Attribution compliance is a release gate: published records must come from
-  `redistribute: true` sources, geo attribution (DB-IP CC BY 4.0) must be
+  `redistribute: true` sources, geo attribution (DB-IP CC BY 4.0), share-alike attribution notices and the curated overlay provenance must be
   present, and each record carries per-source licence/attribution data.

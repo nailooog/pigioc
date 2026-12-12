@@ -56,7 +56,7 @@ its map geometry and its dataset are served from the same origin.
   vendor advisories, community lists and research feeds. Each source's license,
   redistribution flag and required attribution are recorded in
   [docs/SOURCES.md](docs/SOURCES.md) and in `data/v1/meta.json`; every published
-  indicator carries the ids, licence identifiers and source URLs of the feeds that reported it; the licence/attribution text is published in `meta.json`, `sources.json` and the Sources page, and must be preserved when redistributing derived datasets.
+  indicator carries the ids, licence identifiers and source URLs of the feeds that reported it; the licence/attribution text is published in `meta.json`, `sources.json` and the Sources page, and must be preserved when redistributing derived datasets. Share-alike sources (e.g. Phishing.Database is MIT; KADhosts, CIRCL MISP OSINT and malware-filter phishing output are CC BY-SA 4.0) retain their upstream terms; the curated research overlay cites its public-report sources in `data/curated/README.md`.
 
 ## Build tooling (not distributed)
 

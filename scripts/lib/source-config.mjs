@@ -72,7 +72,7 @@ const FORMAT_OPTIONS = {
   atom: ['fetchArticles', 'maxArticles', 'articleContentSelector', 'includeLinkAsIoc'],
   'wechat-rss': ['fetchArticles', 'maxArticles', 'articleContentSelector', 'includeLinkAsIoc'],
   stix: [],
-  misp: ['feedManifest'],
+  misp: ['feedManifest', 'maxManifestEvents'],
   'html-list': [
     'itemSelector',
     'linkSelector',
@@ -121,7 +121,7 @@ const ATTRIBUTION_LICENSE_PATTERNS = [
 ]
 
 /** Licences that forbid, or are incompatible with, republishing. */
-const NON_REDISTRIBUTABLE_PATTERNS = [/\bNC\b/i, /non[- ]?commercial/i, /\bSA\b/i, /share[- ]?alike/i]
+const NON_REDISTRIBUTABLE_PATTERNS = [/\bNC\b/i, /non[- ]?commercial/i]
 
 /** Marker for a source that needs an environment credential that is missing. */
 export class MissingCredentialError extends Error {
@@ -381,7 +381,7 @@ export function validateSource(raw, context = {}) {
       const allowed = REDISTRIBUTABLE_LICENSE_PATTERNS.some((pattern) => pattern.test(licenseName))
       if (!allowed || incompatible) {
         addError(
-          `redistribute: true requires a licence that permits republication (CC0, CC-BY, public domain, Unlicense, MIT/BSD/Apache, OGL); got "${licenseName}"`,
+          `redistribute: true requires a licence that permits republication (CC0, CC-BY, CC-BY-SA, public domain, Unlicense, MIT/BSD/Apache, OGL); got "${licenseName}"`,
         )
       }
     }

@@ -156,7 +156,7 @@ quality = validationStrength(type)          # cve 25, sha256 22, sha1 18, md5 16
 
 Quality gates (configurable CLI flags): records below **quality 12** or
 **confidence 5** are dropped; expired records are dropped unless
-`--include-expired`; whitelisted records are never published.
+`--include-expired` (the sync workflow publishes them so historical/curated indicators remain queryable); whitelisted records are never published.
 
 ## Caps, priority and size budgets
 
@@ -171,7 +171,7 @@ value):
 * **Global cap**: `--max-indicators`, default **150 000**. Lower it for
   forks/small deployments (e.g. `--max-indicators 30000`) to shrink the Pages
   payload; the committed seed uses 3 000.
-* Default size budget: static dataset ≤ 400 MiB (verifier fails above it; seed
+* Default size budget: static dataset ≤ 900 MiB (verifier fails above it; seed
   ≤ 3 MiB). The builder warns when the budget is exceeded.
 * Feed pages are 250 records and only non-empty lookup shards are written, so a
   client fetches one small shard/page per action.
@@ -209,10 +209,23 @@ loss before the build, and the regression gate is a second line of defence.
 (`--strict` remains available as a crawler development/smoke-run option, but it
 is not what the sync workflow uses.)
 
+
+## Curated research overlay
+
+`data/curated/` is a small, cited overlay of historical indicator facts from
+public threat reports. `scripts/data/apply-curated.mjs` merges it into the crawl
+output before the build (idempotently), so entries pass through the same
+validation, dedupe, scoring and geo pipeline. The source is pinned as
+`priority: true` so the global publication cap cannot silently drop it, and its
+old records are published as `expired` because the sync build uses
+`--include-expired`. The compilation is CC0-1.0; the underlying facts are
+attributed to the cited reports and no report prose is copied. The overlay is
+transparent and removable.
+
 ## Limitations and known trade-offs
 
 * **Static shards** mean no server-side aggregation or pagination beyond the
-  published feed pages; expired records are not kept unless built in.
+  published feed pages; the sync workflow builds with `--include-expired`, so historical records are available with an `expired` status and first/last-seen dates.
 * **CVE indicators** are vulnerability identifiers extracted from exploited-
   vulnerability catalogues/advisories, not an exhaustive vulnerability
   database; see the CVE catalogues for authoritative metadata.
@@ -229,6 +242,7 @@ is not what the sync workflow uses.)
 * **Cross-source family disagreement** resolves to the most frequent label; the
   original per-source context is not republished (only the indicator facts).
 * **Attribution/licence compliance** depends on the source catalog being
-  correct; redistribution-disabled sources are dropped mechanically, and the
+  correct; redistribution-disabled sources are dropped mechanically, share-alike
+  records retain their CC-BY-SA terms/attribution, and the
   gate/verifier enforce that published records only come from
   `redistribute: true` sources.

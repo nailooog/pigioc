@@ -1,0 +1,20 @@
+[
+  {
+    "id": "curated-public-reports",
+    "name": "Curated historical IOCs from public threat reports",
+    "category": "research",
+    "format": "curated",
+    "enabled": true,
+    "redistribute": true,
+    "status": "ok",
+    "homepage": "https://github.com/nailooog/pigioc/blob/main/data/curated/README.md",
+    "feedUrl": "https://github.com/nailooog/pigioc/blob/main/data/curated/observations.json",
+    "language": "en",
+    "license": "CC0-1.0 (curated compilation; cited source facts)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Curated by Pig IOC from public reports: Antiy LemonDuck analysis (2023-03-10), Bitdefender Beapy white paper, URLhaus/urlscan modem.pw record (2021), public reputation listings for fget-career.com",
+    "excluded": false,
+    "priority": true,
+    "indicators": 0
+  }
+]

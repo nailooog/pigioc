@@ -1,0 +1,26 @@
+# Pig IOC source: Phishing.Database — active phishing domains
+# Category: community · Format: txt · Language: en
+# Redistribution: allowed (MIT) · Enabled by default: yes
+id: "phishing-database-active"
+name: "Phishing.Database — active phishing domains"
+category: "community"
+format: "txt"
+url: "https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt"
+homepage: "https://github.com/mitchellkrogza/Phishing.Database"
+language: "en"
+redistribute: true
+license:
+  name: "MIT"
+  url: "https://opensource.org/license/mit"
+attribution: "Phishing.Database by Mitchell Krog and contributors (MIT)"
+tags:
+  - "phishing"
+  - "malware"
+iocTypes:
+  - "domain"
+rateLimitMs: 2000
+timeoutMs: 120000
+retries: 2
+maxRecords: 220000
+options: {}
+notes: "Active phishing domain list maintained by the Phishing.Database project (MIT). Plain one-domain-per-line feed; very large, capped by maxRecords and the global publication cap. Some entries are wildcard-host style malicious hostnames; the pipeline validates and scores them like every other source."

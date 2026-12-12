@@ -74,11 +74,11 @@ const GEO_PROVIDER = 'DB-IP'
 const GEO_ATTRIBUTION = 'IP Geolocation by DB-IP (https://db-ip.com)'
 
 const DEFAULT_BUDGETS = {
-  dataBytes: 400 * 1024 * 1024,
+  dataBytes: 900 * 1024 * 1024,
   seedBytes: 3 * 1024 * 1024,
   exportsBytes: 1024 * 1024 * 1024,
-  maxJsonParseBytes: 256 * 1024 * 1024,
-  maxShardFiles: 2500,
+  maxJsonParseBytes: 600 * 1024 * 1024,
+  maxShardFiles: 4000,
 }
 
 function createReporter(log) {

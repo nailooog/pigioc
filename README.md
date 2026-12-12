@@ -7,7 +7,7 @@
 **Free IP and domain threat intelligence — collected, verified and served as an open static API.**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-14171a.svg)](LICENSE)
-[![Sources](https://img.shields.io/badge/public%20sources-40%2B-e58a9e.svg)](docs/SOURCES.md)
+[![Sources](https://img.shields.io/badge/public%20sources-78-e58a9e.svg)](docs/SOURCES.md)
 [![API](https://img.shields.io/badge/api-static%20JSON-14171a.svg)](docs/API.md)
 [![UI](https://img.shields.io/badge/interface-dark%20%2F%20light-e58a9e.svg)](docs/ARCHITECTURE.md)
 
@@ -23,7 +23,7 @@ as a static, cache-friendly JSON service with full dataset exports.
 
 ## Highlights
 
-- **40+ free public sources.** Open IOC feeds, CERT and government notices (including Chinese national platforms), enterprise vendor advisories, community blocklists, research feeds and configurable WeChat public-account RSS bridges.
+- **78 public source configurations + a curated historical overlay.** Open IOC feeds, CERT and government notices (including Chinese national platforms), enterprise vendor advisories, community blocklists, research feeds and configurable WeChat public-account RSS bridges. The published dataset currently carries **~220,000 IP/domain/hash/CVE indicators**, including CC-BY-SA-licensed and curated historical indicators with explicit provenance and licence obligations.
 - **Clean intelligence, not raw noise.** Strict canonicalization and validation (IP/CIDR/domain/URL/hash/CVE), cross-source deduplication, threat classification, confidence and quality scoring, benign/allowlist filtering, expiry handling.
 - **Geo and network enrichment.** Every IP is mapped to country, region, city and coordinates via the free DB-IP Lite database, with ASN organization details; the UI plots everything on an offline world map.
 - **Intelligence as a service.** A serverless static API with hash-bucketed exact lookup, browsable feeds, dataset metadata, JSON Schema and OpenAPI; full exports in JSONL, CSV, STIX 2.1 and MISP; a local `npm run serve` mode exposes the same API plus a server-side lookup endpoint.

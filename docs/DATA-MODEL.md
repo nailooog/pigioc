@@ -28,7 +28,7 @@ lookup shards and feed pages; the same object shape is used in exports.
 | `sources` | `SourceRef[]` | Provenance (see below), one entry per source + feed/article URL. |
 | `observations` | integer ≥ 1 | Number of crawler observations merged into this record. |
 | `firstSeen` / `lastSeen` | ISO-8601 | Earliest/latest sighting across all sources. |
-| `status` | `IocStatus` | `active`, `expired` (published only with `--include-expired`); `whitelisted` is never published. |
+| `status` | `IocStatus` | `active`, `expired` (published by the sync workflow with `--include-expired`); `whitelisted` is never published. |
 | `geo` | `GeoInfo?` | Country/city/coordinates/timezone from DB-IP Lite (IP records; domains when `--resolve-domains`). |
 | `asn` | `AsnInfo?` | ASN number/org/country from DB-IP Lite ASN. |
 | `cves` | string[]? | Related CVE ids extracted from the source context. |
@@ -181,7 +181,7 @@ datasets use a single shard. Clients must never hard-code these numbers.
 | `manifest.json` | JSON | Counts, per-file size/SHA-256, licences, geo provenance, attribution. |
 
 All exported datasets contain the same published indicator set as the static
-artifacts (default: active only; `--include-expired` adds expired records).
+artifacts (the sync workflow uses `--include-expired`, so historical/curated records appear with `expired` status).
 
 ## Licensing
 

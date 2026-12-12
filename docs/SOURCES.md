@@ -71,16 +71,19 @@ republication. The validator (`npm run sources:validate`) **rejects**
 
 | Decision | Meaning | Examples in this catalog |
 | --- | --- | --- |
-| `redistribute: true` | Indicators may appear in published Pig IOC feeds/API/exports. Attribution is shown in the source catalog and per-indicator provenance. | abuse.ch Feodo Tracker/SSLBL (CC0), IPsum (Unlicense), malware-filter URLhaus filter (MIT), Tor mirror (MIT), CISA/KEV (U.S. public domain), NCSC UK (OGL v3.0), CERT-FR (Licence Ouverte 2.0), CERT-EU (CC BY 4.0), ACSC (CC BY 4.0, currently disabled), TweetFeed (CC0) |
-| `redistribute: false` | Indicators may be used for local enrichment only where the upstream terms permit it, and are excluded from published data (reported as `redistribution-excluded` in source health). | abuse.ch URLhaus/ThreatFox (current fair-use terms), malware-filter phishing filter (CC BY-SA 4.0), blocklist.de, FireHOL aggregations, Spamhaus, CINS, Binary Defense, GreenSnow, Emerging Threats, OpenPhish, Turris (CC BY-NC-SA), Hagezi (GPL-3.0), CIRCL MISP (CC BY-SA), all vendor/research/CERT copyrighted content |
-| `enabled: false` | Not crawled by default, with a note explaining why (missing credential, restricted licence, forbidden, blocked from CI, client-rendered, dead endpoint). | abuse.ch URLhaus/ThreatFox, Spamhaus, DShield, CNVD, CNNVD, CSTIS, Mandiant, 360, QiAnXin, BleepingComputer, SecurityWeek, The Hacker News, 4hou, WeChat bridges |
+| `redistribute: true` | Indicators may appear in published Pig IOC feeds/API/exports. Attribution is shown in the source catalog and per-indicator provenance. Share-alike licences are supported: those records remain under their upstream licence and retain attribution/share-alike obligations. | abuse.ch Feodo Tracker/SSLBL (CC0), IPsum (Unlicense), malware-filter feeds (MIT / CC BY-SA 4.0), Phishing.Database (MIT), KADhosts (CC BY-SA 4.0), CIRCL MISP OSINT (CC BY-SA 4.0), Tor mirror (MIT), CISA/KEV (public domain), NCSC UK (OGL v3.0), CERT-FR (Licence Ouverte 2.0), CERT-EU (CC BY 4.0), ACSC (CC BY 4.0, currently disabled), TweetFeed (CC0) |
+| `redistribute: false` | Indicators may be used for local enrichment only where the upstream terms permit it, and are excluded from published data (reported as `redistribution-excluded` in source health). | abuse.ch URLhaus/ThreatFox (current fair-use terms), blocklist.de, FireHOL aggregations, Spamhaus, CINS, Binary Defense, GreenSnow, Emerging Threats, OpenPhish, Turris (CC BY-NC-SA), Hagezi (GPL-3.0), all vendor/research/CERT copyrighted content |
+| `enabled: false` | Not crawled by default, with a note explaining why (missing credential, restricted licence, forbidden, blocked from CI, client-rendered, dead endpoint). | abuse.ch URLhaus/ThreatFox, HaGeZi (GPL-3.0 policy exclusion), Spamhaus, DShield, CNVD, CNNVD, CSTIS, Mandiant, 360, QiAnXin, BleepingComputer, SecurityWeek, The Hacker News, 4hou, WeChat bridges |
 
 Attribution requirements implemented by the service: every indicator carries a
 `SourceRef` with `id`, `name`, `category`, homepage, feed/article URL and
 licence; `meta.json`, `sources.json` and the website's Sources page render the
 catalog with licence links and attribution strings. CC-BY/OGL/Licence
 Ouverte/MIT/CC-BY-SA sources **must** carry their required attribution text in
-the YAML `attribution` field (enforced by validation).
+the YAML `attribution` field (enforced by validation). CC BY-SA sources are
+published with a **share-alike notice**: consumers redistributing the affected
+records must preserve the upstream licence, attribution and share-alike terms.
+The aggregated database is a collective work; it is not relicensed as MIT.
 
 Credentials (`ABUSECH_AUTH_KEY`, …) are never stored in YAML or committed;
 sources reference an environment variable through `auth.env` or a
@@ -90,10 +93,12 @@ sources reference an environment variable through `auth.env` or a
 
 ## Sources
 
-The catalog contains **76** sources in **open-ioc 22 · cert 11 · government 7 · vendor 14 · community 8 · wechat 3 · research 11** categories:
-**51 enabled by default** and **25 disabled**, of which
-**16** are redistribution-enabled. Formats used:
-**txt 21 · csv 6 · json 2 · rss 26 · atom 1 · stix 1 · misp 1 · html-list 13 · html-article 1 · wechat-rss 3 · api 1**.
+The catalog contains **78** YAML sources in **open-ioc 22 · cert 11 · government 7 · vendor 14 · community 10 · wechat 3 · research 11** categories:
+**53 enabled by default** and **25 disabled**, of which
+**20** are redistribution-enabled (plus the curated research overlay described
+below, for 79 catalogue entries / 54 enabled / 21 redistribution-enabled in the
+published dataset). Formats used:
+**txt 22 · hosts 1 · csv 6 · json 2 · rss 26 · atom 1 · stix 1 · misp 1 · html-list 13 · html-article 1 · wechat-rss 3 · api 1**.
 
 Legend: **Redist** = indicators may be republished; **Enabled** = crawled by
 default; **Live** = result of the 2026-12-12 live smoke run (`—` = disabled by
@@ -156,11 +161,13 @@ default, `n/a` = skipped for missing credential).
 | talos-blog | Cisco Talos — threat research blog | vendor | rss | en | https://blog.talosintelligence.com/rss/ | Copyright — Cisco Talos copyright; no repub… | no | yes | ok (15) | Cisco Talos research blog (RSS); IOC-rich articles, facts only and not republished. |
 | unit42-blog | Palo Alto Networks Unit 42 — threat research | vendor | rss | en | https://unit42.paloaltonetworks.com/feed/ | Copyright — Palo Alto Networks Unit 42 copy… | no | yes | ok (7) | Unit 42 research blog RSS; IOC-rich articles, facts only and not republished. |
 | welivesecurity-blog | ESET WeLiveSecurity | vendor | rss | en | https://www.welivesecurity.com/en/rss/feed/ | Copyright — ESET WeLiveSecurity terms; no r… | no | yes | ok (2) | ESET research blog RSS; IOC-rich articles, facts only and not republished. |
-| circl-misp-osint | CIRCL MISP OSINT feed | community | misp | en | https://www.circl.lu/doc/misp/feed-osint/manifest.json | CC-BY-SA-4.0 (CIRCL MISP OSINT feed; mixed … | no | yes | ok (15) | MISP feed manifest (object map keyed by event UUID); the crawler fetches the most recent events only. ShareAlike upstream licences: used for enrichme… |
+| circl-misp-osint | CIRCL MISP OSINT feed | community | misp | en | https://www.circl.lu/doc/misp/feed-osint/manifest.json | CC-BY-SA-4.0 (CIRCL MISP OSINT feed; mixed upstream event licences) | yes | yes | ok (280) | MISP feed manifest (object map keyed by event UUID); the crawler fetches the 60 most recent events by default (`options.maxManifestEvents`). CC BY-SA 4.0: published indicators retain upstream event licences, attribution and share-alike obligations. |
 | hagezi-tif-domains | HaGeZi — Threat Intelligence Feed (domains) | community | txt | en | https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wi… | GPL-3.0 | no | no | — | Disabled by default: the feed is ~14 MB and jsDelivr throttling made it exceed the 180 s source budget from CI. GPL-3.0 data also has copyleft implic… |
 | ipsum-aggregator | IPsum — aggregated malicious IP list | community | txt | en | https://raw.githubusercontent.com/stamparm/ipsum/master/ips… | Unlicense | yes | yes | ok (15) | Daily aggregation of 30+ public blocklists; each line is "IP<TAB>occurrence-count", the count is kept as tag context. Unlicense permits republication. |
-| malwarefilter-phishing-domains | malware-filter — phishing domain filter | community | txt | en | https://malware-filter.gitlab.io/malware-filter/phishing-fi… | CC-BY-SA-4.0 | no | yes | ok (15) — excluded | Domain blocklist generated by malware-filter from public phishing feeds. The filter output is CC BY-SA 4.0 (share-alike), so it is collected for local enrichment only and excluded from all published data. |
+| kadhosts | KADhosts — anti-scam and malware hosts filter | community | hosts | pl | https://cdn.jsdelivr.net/gh/PolishFiltersTeam/KADhosts@master/KADhosts.txt | CC-BY-SA-4.0 | yes | yes | ok (52000) | Hosts-format Polish/global scam, phishing and malware filter maintained by Filters Heroes (based on CERT Polska and other public feeds). CC BY-SA 4.0: attribution and share-alike obligations apply to published records. |
+| malwarefilter-phishing-domains | malware-filter — phishing domain filter | community | txt | en | https://malware-filter.gitlab.io/malware-filter/phishing-fi… | CC-BY-SA-4.0 | yes | yes | ok (16045) | Domain blocklist generated by malware-filter from public phishing feeds. CC BY-SA 4.0: published indicators remain under that licence with attribution and share-alike obligations. |
 | malwarefilter-urlhaus-domains | malware-filter — URLhaus domain filter | community | txt | en | https://malware-filter.gitlab.io/malware-filter/urlhaus-fil… | MIT | yes | yes | ok (15) | Plain domain blocklist (one FQDN per line) generated from abuse.ch URLhaus by the malware-filter project. |
+| phishing-database-active | Phishing.Database — active phishing domains | community | txt | en | https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt | MIT | yes | yes | ok (220000) | Large active phishing-domain list maintained by the Phishing.Database project (MIT). Capped by `maxRecords` and the global publication cap; the pipeline validates, scores and deduplicates entries like any other source. |
 | tor-exit-nodes | Tor exit nodes (SecOps-Institute hourly list) | community | txt | en | https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-A… | MIT | yes | yes | failed | Hourly-updated Tor exit-node IP list (MIT repository). The official check.torproject.org/torbulkexitlist endpoint was unreachable from our environmen… |
 | tweetfeed-csv | TweetFeed — community IOCs (CSV) | community | csv | en | https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/m… | CC0-1.0 | yes | yes | ok (15) | Headerless CSV: timestamp, reporter, type, value, tags, source tweet URL; column inference picks the value column automatically. |
 | tweetfeed-stix | TweetFeed — community IOCs (STIX 2.1) | community | stix | en | https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/m… | CC0-1.0 | yes | yes | ok (15) | Daily STIX 2.1 bundle of IOCs shared by the infosec community on Twitter/X (CC0 data feeds). |
@@ -191,7 +198,7 @@ default, `n/a` = skipped for missing credential).
 | CC-BY-4.0 (CERT-EU, ACSC) | Credit the author/organisation and licence, link the licence. |
 | OGL v3.0 (NCSC UK) | "© Crown copyright, National Cyber Security Centre, licensed under the Open Government Licence v3.0". |
 | Licence Ouverte 2.0 (CERT-FR) | Credit CERT-FR/ANSSI as the source; keep the licence reference. |
-| CC-BY-NC-SA-4.0 (Turris) / CC-BY-SA-4.0 (CIRCL) / GPL-3.0 (HaGeZi) | Attribution + share-alike/non-commercial terms are **incompatible with republication** in our mixed dataset, so these sources are enrichment-only (`redistribute: false`). |
+| CC-BY-NC-SA-4.0 (Turris) / GPL-3.0 (HaGeZi) | Non-commercial or copyleft terms are not used for published bulk data in this project, so these remain enrichment-only (`redistribute: false`). CC-BY-SA-4.0 sources (KADhosts, CIRCL MISP OSINT, malware-filter phishing output) **are** published with attribution and share-alike notices. |
 
 ---
 
@@ -329,8 +336,8 @@ terms and the account's copyright position, and never point the `url` at
 | BleepingComputer / SecurityWeek / The Record | RSS feeds | **HTTP 403** bot challenges from our environment; BleepingComputer/SecurityWeek disabled |
 | The Hacker News | `thehackernews.com/feeds/posts/default` | FeedBurner redirect connect timeout; disabled |
 | 4hou | `4hou.com/feed` | Reachable, but robots.txt Content-Signal restricts AI use; disabled by policy |
-| CIRCL MISP OSINT feed | `circl.lu/doc/misp/feed-osint/manifest.json` | Reachable but very slow (~50 s per MB from CI); enabled with a 120 s timeout and CC-BY-SA → enrichment-only |
-| HaGeZi TIF | `cdn.jsdelivr.net/gh/hagezi/…/tif-onlydomains.txt` | Reachable (~14 MB, GPL-3.0); enabled, enrichment-only |
+| CIRCL MISP OSINT feed | `circl.lu/doc/misp/feed-osint/manifest.json` | Reachable; enabled with a 120 s timeout. CC-BY-SA event data is published with attribution/share-alike notices (60 most recent events per crawl). |
+| HaGeZi TIF | `cdn.jsdelivr.net/gh/hagezi/…/tif-onlydomains.txt` | Reachable; disabled because GPL-3.0 data is kept enrichment-only under this project's licence policy |
 | ACSC (Australia) | `cyber.gov.au/rss/alerts` | Connect timeout (likely geo/egress filtering); disabled |
 
 ---
@@ -350,3 +357,24 @@ terms and the account's copyright position, and never point the `url` at
   (egress filtering, IPv6 black holes, GitHub raw rate limits). The crawler
   prefers IPv4, retries, and falls back to cached data, marking the source
   `degraded` instead of failing the whole run.
+
+
+## Curated research overlay
+
+The publishable catalogue also includes one non-YAML overlay:
+**`curated-public-reports`** (79th catalogue entry). It adds a small number of
+historical indicator facts cited in public threat reports that are otherwise not
+available from redistributable feeds (for example the LemonDuck C2 family, a
+2021 URLhaus/urlscan payload domain and a public malware-distributor listing).
+
+- `data/curated/observations.json` — indicators with report citations;
+- `data/curated/sources.json` — provenance/licence metadata;
+- merged by `scripts/data/apply-curated.mjs` before the build;
+- marked `priority: true` so entries survive the global publication cap;
+- published as `expired` where the cited evidence is old (`--include-expired`),
+  with first/last-seen dates and status shown in UI/API;
+- compilation licensed **CC0-1.0**; underlying facts are attributed to the cited
+  public reports (no report text is copied).
+
+The overlay is transparent and removable: delete `data/curated/` and the workflow
+step to publish only feed-derived data.

@@ -46,7 +46,8 @@ const ATTRIBUTE_TYPE_MAP = {
   'vulnerability': 'cve',
 }
 
-const MAX_MANIFEST_EVENTS = 3
+const DEFAULT_MAX_MANIFEST_EVENTS = 3
+const MAX_MANIFEST_EVENTS = 200
 
 /** True when the JSON document looks like an event rather than a feed manifest. */
 function looksLikeEvent(value) {
@@ -237,7 +238,9 @@ export async function parse(ctx) {
       throw new ParseError('payload is a MISP feed manifest but options.feedManifest is disabled', { url: primaryUrl })
     }
     const sorted = [...manifest].sort((a, b) => Number(b.timestamp ?? 0) - Number(a.timestamp ?? 0))
-    const selected = sorted.slice(0, Math.min(MAX_MANIFEST_EVENTS, Math.max(1, Math.floor((ctx.maxRecords ?? 2000) / 50))))
+    const configured = Number(ctx.source?.options?.maxManifestEvents)
+    const eventLimit = Number.isFinite(configured) && configured > 0 ? Math.min(configured, MAX_MANIFEST_EVENTS) : DEFAULT_MAX_MANIFEST_EVENTS
+    const selected = sorted.slice(0, Math.min(eventLimit, Math.max(1, Math.floor((ctx.maxRecords ?? 2000) / 50))))
     documents = []
     let failures = 0
     for (const entry of selected) {

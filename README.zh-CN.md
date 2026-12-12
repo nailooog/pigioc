@@ -7,7 +7,7 @@
 **免费 IP / 域名威胁情报——自动采集、校验、增强，并以开放静态 API 提供服务。**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-14171a.svg)](LICENSE)
-[![Sources](https://img.shields.io/badge/public%20sources-40%2B-e58a9e.svg)](docs/SOURCES.md)
+[![Sources](https://img.shields.io/badge/public%20sources-78-e58a9e.svg)](docs/SOURCES.md)
 [![API](https://img.shields.io/badge/api-static%20JSON-14171a.svg)](docs/API.md)
 
 Pig IOC 持续采集公开威胁情报源、CERT/国家网络安全通报、企业安全公告与社区研究，
@@ -20,7 +20,7 @@ Pig IOC 持续采集公开威胁情报源、CERT/国家网络安全通报、企�
 
 ## 核心特性
 
-- **40+ 免费公开情报源**：开放 IOC Feed、CERT 与国家网络安全平台、企业安全公告、社区黑名单、研究博客，以及可配置的微信公众号 RSS 桥接源。
+- **78 个公开来源配置 + 一个可追溯的历史情报补充集**：开放 IOC Feed、CERT 与国家网络安全平台、企业安全公告、社区黑名单、研究博客，以及可配置的微信公众号 RSS 桥接源。公开数据集目前包含 **约 22 万条 IP/域名/哈希/CVE 指标**，其中包括 CC-BY-SA 许可数据与带明确来源/许可义务的历史情报。
 - **清理后的情报而非原始噪声**：IP/CIDR/域名/URL/哈希/CVE 严格规范化与校验、跨源去重、威胁分类、置信度与质量评分、白名单/噪声过滤、过期状态管理。
 - **地理位置与网络增强**：基于免费的 DB-IP Lite 库为每个 IP 解析国家/地区/城市/经纬度及 ASN 组织信息，前端在内置世界地图上可视化。
 - **情报服务化**：无服务器静态 JSON API，支持哈希分片精确查询、可浏览 Feed、元数据、JSON Schema 与 OpenAPI；每日数据集附带 JSONL、CSV、STIX 2.1、MISP 完整导出；`npm run serve` 可在本地启动同样的 API 并提供服务端查询端点。

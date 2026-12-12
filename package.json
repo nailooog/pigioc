@@ -23,7 +23,8 @@
     "geo:update": "node scripts/geo/update.mjs",
     "serve": "node scripts/serve.mjs",
     "crawl:gate": "node scripts/crawl/gate-sources.mjs",
-    "i18n:check": "node scripts/i18n/check.mjs"
+    "i18n:check": "node scripts/i18n/check.mjs",
+    "data:curated": "node scripts/data/apply-curated.mjs"
   },
   "dependencies": {
     "@tanstack/react-virtual": "^3.14.34",

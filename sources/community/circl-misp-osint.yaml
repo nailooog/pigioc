@@ -1,6 +1,6 @@
 # Pig IOC source: CIRCL MISP OSINT feed
 # Category: community · Format: misp · Language: en
-# Redistribution: not allowed · Enabled by default: yes
+# Redistribution: allowed with attribution + share-alike (CC BY-SA 4.0) · Enabled by default: yes
 id: "circl-misp-osint"
 name: "CIRCL MISP OSINT feed"
 category: "community"
@@ -8,7 +8,7 @@ format: "misp"
 url: "https://www.circl.lu/doc/misp/feed-osint/manifest.json"
 homepage: "https://www.circl.lu/doc/misp/feed-osint/"
 language: "en"
-redistribute: false
+redistribute: true
 license:
   name: "CC-BY-SA-4.0 (CIRCL MISP OSINT feed; mixed upstream event licences)"
   url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -24,9 +24,10 @@ iocTypes:
   - "sha1"
   - "sha256"
   - "cve"
-rateLimitMs: 5000
+rateLimitMs: 500
 timeoutMs: 120000
 retries: 2
-maxRecords: 2000
-options: {}
-notes: "MISP feed manifest (object map keyed by event UUID); the crawler fetches the most recent events only. ShareAlike upstream licences: used for enrichment, not republished."
+maxRecords: 30000
+options:
+  maxManifestEvents: 60
+notes: "MISP feed manifest (object map keyed by event UUID); the crawler fetches the 60 most recent events (configurable). CC BY-SA 4.0 with mixed upstream event licences: published indicators remain under the applicable event licence; attribution required and share-alike obligations documented in docs/SOURCES.md."

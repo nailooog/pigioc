@@ -8,7 +8,7 @@ object storage). There is no request-time backend, no accounts and no tracking.
 ## System overview
 
 ```
-              sources/*.yaml (40+ feeds, licences, redistribution flags)
+              sources/*.yaml + data/curated (78 feeds + curated overlay, licences, redistribution flags)
                               │
                  ┌────────────▼─────────────┐
                  │ crawler (Node, CI)       │
@@ -40,6 +40,7 @@ object storage). There is no request-time backend, no accounts and no tracking.
 | Area | Location | Responsibility |
 | --- | --- | --- |
 | Source catalog | `sources/**/*.yaml` | Declarative feeds: URL, format, category, parser options, licence, redistribution policy, attribution, language, caps |
+| Curated overlay | `data/curated/` | Small, cited historical IOC facts merged before build; priority-pinned through the publication cap |
 | Crawler | `scripts/crawl/`, `scripts/lib/{http,cache,source-config,extract}.mjs`, `scripts/lib/parsers/` | Fetch with caching/rate limits, parse every supported format, extract and defang IOCs, emit observations |
 | Pipeline | `scripts/lib/{canonical,validate,dedupe,classify,score,geo,geo-db}.mjs` | Canonicalize, validate, merge, classify, score, enrich |
 | Geo data | `scripts/geo/`, `.geo-cache/` (gitignored) | Download and verify DB-IP Lite city/ASN MMDBs, offline lookups |
@@ -140,7 +141,7 @@ origin (or `VITE_DATA_BASE` for a local/mirrored API).
 | Workflow | Trigger | Behaviour |
 | --- | --- | --- |
 | `ci.yml` | push/PR | typecheck, tests, source validation, seed verification, build |
-| `sync-intel.yml` | every 6 hours + manual | crawl, source-health gate, geo refresh, build, verify, regression gate vs previous release, publish `ioc-data` release asset, upload artifact |
+| `sync-intel.yml` | every 6 hours + manual | crawl, source-health gate, curated overlay merge, geo refresh, build (`--include-expired`, capped), verify, regression gate vs previous release, publish `ioc-data` release asset, upload artifact |
 | `deploy.yml` | push main, manual, successful sync | download latest `ioc-data` asset (or seed), test, build, deploy Pages |
 
 Gates that must pass before publishing:
@@ -165,7 +166,8 @@ provided through GitHub Actions secrets.
 - Secrets never enter the repository or build artifacts; `.gitignore` excludes
   environment files, caches, geo databases and internal planning notes.
 - Data lives under upstream licences; only redistribution-permitted sources are
-  published, with attribution in every indicator and in `meta.json`.
+  published, with attribution in every indicator and in `meta.json`. Share-alike
+  sources keep their CC-BY-SA terms; the aggregated database is not relicensed as MIT.
 
 ## Repository layout
 

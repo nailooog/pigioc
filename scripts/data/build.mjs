@@ -785,20 +785,53 @@ export async function buildDataset(options = {}) {
     sourceCapById.set(source.id, Math.max(1, Math.min(perSourceMax, cap)))
   }
   const selected = []
+  const selectedKeys = new Set()
   const selectedCountBySource = new Map()
-  for (const indicator of candidatesAfterGates) {
+  const selectIndicator = (indicator) => {
+    const key = `${indicator.type}:${indicator.value}`
+    if (selectedKeys.has(key)) return false
     const primary = indicator.sources[0]?.id
     const cap = primary ? sourceCapById.get(primary) ?? perSourceMax : perSourceMax
     const used = primary ? selectedCountBySource.get(primary) ?? 0 : 0
-    if (used >= cap) continue
+    if (used >= cap) return false
+    if (selected.length >= maxIndicators) {
+      stats.caps.truncated = true
+      return false
+    }
     selected.push(indicator)
+    selectedKeys.add(key)
     for (const source of indicator.sources) {
       selectedCountBySource.set(source.id, (selectedCountBySource.get(source.id) ?? 0) + 1)
     }
+    return true
+  }
+
+  // Coverage guarantee: keep every candidate of small indicator types (URLs,
+  // hashes, CVEs, IPv6, ...) before the cap is consumed by high-volume IP and
+  // domain feeds. This prevents a large source expansion from silently removing
+  // a whole indicator type (the regression gate rejects that).
+  const typeTotals = new Map()
+  for (const indicator of candidatesAfterGates) {
+    typeTotals.set(indicator.type, (typeTotals.get(indicator.type) ?? 0) + 1)
+  }
+  const smallTypes = [...typeTotals.entries()]
+    .filter(([, count]) => count <= 5000)
+    .map(([type]) => type)
+    .sort()
+  for (const type of smallTypes) {
+    for (const indicator of candidatesAfterGates) {
+      if (indicator.type !== type) continue
+      if (selected.length >= maxIndicators) break
+      selectIndicator(indicator)
+    }
+  }
+  // Global priority fill: curated entries (priority) first, then quality.
+  for (const indicator of candidatesAfterGates) {
     if (selected.length >= maxIndicators) {
       stats.caps.truncated = true
       break
     }
+    selectIndicator(indicator)
   }
   stats.caps.selected = selected.length
   if (stats.caps.truncated) {

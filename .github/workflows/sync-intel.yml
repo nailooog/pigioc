@@ -12,6 +12,9 @@ name: Sync Intel
 # Credentials are optional; sources whose credentials are missing are skipped.
 
 on:
+  # Temporary push trigger for end-to-end validation of the sync pipeline.
+  push:
+    branches: [main]
   schedule:
     # Every 6 hours at :17 UTC.
     - cron: '17 */6 * * *'
